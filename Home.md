@@ -1,4 +1,5 @@
-![ONIE Logo](images/ONIE-logo-green-160x60.png)
+![ONIE Logo](./images/ONIE-logo-green-160x60.png)
+
 ## Open Network Install Environment
 
 ONIE is a small operating system, pre-installed as firmware on bare
