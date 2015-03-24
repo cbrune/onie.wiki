@@ -3,6 +3,19 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Building the Demo Installer](#building-the-demo-installer)
+* [Using the Installer with ONIE](#using-the-installer-with-onie)
+  * [Installing and Setting Up an HTTP Server](#installing-and-setting-up-an-http-server-on-your-build-host)
+  * [Powering on the Network Switch](#powering-on-the-network-switch)
+* [Demo Network Operating System](#demo-network-operating-system)
+  * [Re-installing or Installing a Different OS](#re-installing-or-installing-a-different-os)
+  * [Uninstalling to Wipe the Machine Clean](#uninstalling-to-wipe-the-machine-clean)
+  * [Rescue Boot](#rescue-boot)
+  * [Updating ONIE](#updating-onie)
+* [Demo Source Code Layout](#demo-source-code-layout)
+
 The demo OS installer and runtime illustrate a number of ONIE
 concepts, useful for OS vendors creating their own ONIE-compatible
 installers:

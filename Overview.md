@@ -4,6 +4,18 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Project Overview](#project-overview)
+* [Design Overview](#design-overview)
+  * [Initial System Boot](#initial-system-boot)
+  * [Subsequent System Boots](#subsequent-system-boots)
+  * [Locating an Installer Image](#locating-an-installer-image)
+  * [Installer Execution Environment](#installer-execution-environment)
+  * [Installer Overview](#installer-overview)
+  * [Network Operating System Interface](#network-operating-system-interface)
+  * [Updating ONIE](#updating-onie)
+
 ## Project Overview
 
 The Open Network Install Environment (ONIE) is an open source
@@ -57,9 +69,9 @@ for bare metal network switches that provides an environment for
 automated provisioning. ONIE utilizes the CPU complex of the switch,
 but not the forwarding data plane as shown in the following figure:
 
-> [[images/CPU_Complex.png]]
+[[images/CPU_Complex.png]]
 > Typical Network Switch CPU Complex -- ONIE uses the elements
-> highlighted on the left
+> highlighted on the left.
 
 ### Initial System Boot
 
