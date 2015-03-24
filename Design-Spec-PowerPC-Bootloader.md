@@ -398,4 +398,4 @@ booting ONIE.
 For development and debug use to pass additional kernel arguments when
 booting ONIE.
 
-#### [[&lt;&lt; Previous: PowerPC HW Requirements|Design-Spec-PowerPC-HW-Requirements]] | [[Next: PowerPC HW Requirements >>|Design-Spec-PowerPC-HW-Requirements]]
+#### [[&lt;&lt; Previous: PowerPC HW Requirements|Design-Spec-PowerPC-HW-Requirements]] | [[Next: PowerPC Linux Kernel >>|Design-Spec-PowerPC-Linux-Kernel]]
