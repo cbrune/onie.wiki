@@ -206,5 +206,4 @@ CPU architectures:
 - powerpc\_nos\_intf\_update
 - x86\_nos\_intf\_update
 
-####
-     [[&lt;&lt; Previous: Image Discovery|Design-Spec-SW-Image-Discovery]] | [[Next: Updating ONIE >>|Design-Spec-SW-Updating-ONIE]]
+#### [[&lt;&lt; Previous: Image Discovery|Design-Spec-SW-Image-Discovery]] | [[Next: Updating ONIE >>|Design-Spec-SW-Updating-ONIE]]
