@@ -8,7 +8,17 @@ This guide documents the ONIE command line interface.
 Except where noted all commands are available on all CPU
 architectures.
 
-<a name="onie-discovery-start" />
+## Contents
+
+1. [onie-discovery-start](#onie-discovery-start)
+1. [onie-discovery-stop](#onie-discovery-stop)
+1. [onie-nos-install](#onie-nos-install)
+1. [onie-self-update](#onie-self-update)
+1. [onie-support](#onie-support)
+1. [onie-sysinfo](#onie-sysinfo)
+1. [Deprecated Commands](#deprecated-commands)
+1. [x86 Architecture Specific Commands](#x86-architecture-specific-commands)
+
 ## `onie-discovery-start`
 
 ### SYNOPSIS
@@ -25,9 +35,8 @@ process.
 
 ### SEE ALSO
 
-See cli\_onie\_discovery\_stop.
+See [onie-discovery-stop](#onie-discovery-stop)
 
-<a name="onie-discovery-stop" />
 ## `onie-discovery-stop`
 
 ### SYNOPSIS
@@ -44,9 +53,8 @@ process.
 
 ### SEE ALSO
 
-See cli\_onie\_discovery\_start.
+See [onie-discovery-start](#onie-discovery-start)
 
-<a name="onie-nos-install" />
 ## `onie-nos-install`
 
 ### SYNOPSIS
@@ -82,9 +90,8 @@ Here are samples of the accepted URL types:
 
 ### SEE ALSO
 
-See cli\_onie\_self\_update.
+See [onie-self-update](#onie-self-update)
 
-<a name="onie-self-update" />
 ## `onie-self-update`
 
 ### SYNOPSIS
@@ -133,9 +140,8 @@ Here are samples of the accepted URL types:
 
 ### SEE ALSO
 
-See cli\_onie\_nos\_install.
+See [onie-nos-install](#onie-nos-install)
 
-<a name="onie-support" />
 ## `onie-support`
 
 ### SYNOPSIS
@@ -176,7 +182,6 @@ Use scp to copy the tarball to a remote host:
     tester@monster-04's password: 
     onie-support.tar.bz2                          100% 1353     1.3KB/s   00:00    
 
-<a name="onie-sysinfo" />
 ## `onie-sysinfo`
 
 ### SYNOPSIS
