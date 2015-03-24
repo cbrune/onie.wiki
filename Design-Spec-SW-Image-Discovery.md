@@ -259,7 +259,7 @@ options. ONIE requests the following options:
 | 66  | TFTP Server Name | tftp-server-name | string | [2132](http://www.ietf.org/rfc/rfc2132.txt) | behemoth01 (requires DNS) |
 | 67  | TFTP Bootfile Name | bootfile-name or filename | string | [2132](http://www.ietf.org/rfc/rfc2132.txt) | tftp/installer.sh |
 | 72  | HTTP Server IP | www-server | dotted quad | [2132](http://www.ietf.org/rfc/rfc2132.txt) | 10.0.1.251 |
-| 114 | Default URL | default-url | string | [3679](http://www.ietf.org/rfc/rfc3679.txt) | http://server/path/installer |
+| 114 | Default URL | default-url | string | [3679](http://www.ietf.org/rfc/rfc3679.txt) | `http://server/path/installer` |
 | 150 | TFTP Server IP Address | next-server | dotted quad | [5859](http://www.ietf.org/rfc/rfc5859.txt) | 10.50.1.200 |
 
 ### HTTP Requests and HTTP Headers
@@ -285,10 +285,10 @@ The DHCP options discussed previously provide a number of ways to
 express the **exact** URL of the NOS installer. When interpreting
 URLs, ONIE accepts the following URI schemes:
 
-- http://server/path/....
-- https://server/path/....
-- ftp://server/path/....
-- tftp://server/path/....
+- `http://server/path/....`
+- `https://server/path/....`
+- `ftp://server/path/....`
+- `tftp://server/path/....`
 
 The following options can be used to form an exact URL.
 
@@ -326,9 +326,9 @@ conjunction with the default file names:
 | DHCP Options | Name | URL |
 |--------------|------|-----|
 | 67 | TFTP Bootfile | Contents of bootfile [[1](#_1)] |
-| 72 | HTTP Server IP | \http://$http\_server\_ip/${onie\_default\_installer\_names} |
-| 66 | TFTP Server IP | \http://$tftp\_server\_ip/${onie\_default\_installer\_names} |
-|66 | DHCP Server IP | \http://$dhcp\_server\_ip/${onie\_default\_installer\_names} |
+| 72 | HTTP Server IP | `http://$http\_server\_ip/${onie\_default\_installer\_names}` |
+| 66 | TFTP Server IP | `http://$tftp\_server\_ip/${onie\_default\_installer\_names}` |
+|66 | DHCP Server IP | `http://$dhcp\_server\_ip/${onie\_default\_installer\_names}` |
 
 #### TFTP Waterfall
 
