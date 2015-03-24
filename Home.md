@@ -8,9 +8,9 @@ provisioning.
 
 ## OCP Wiki
 
-Visit the <a
-href="http://www.opencompute.org/wiki/Networking/ONIE">OCP ONIE
-Wiki</a> for the most up to date information.
+Visit the [OCP ONIE
+Wiki](http://www.opencompute.org/wiki/Networking/ONIE) for the most up
+to date information.
 
 ## Documentation
 
