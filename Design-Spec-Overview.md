@@ -61,7 +61,6 @@ The following diagram illustrates the ONIE finite state machine.
 > ONIE Finite State Machine.
 
 Alertnate image formats: [PDF](images/onie-fsm.pdf)
-[SVG](images/onie-fsm.svg)
 
 The states and transitions are thoroughly discussed in subsequent
 sections.
