@@ -573,7 +573,7 @@ switch. ONIE uses a baud rate of 115200.
 
 **Footnotes**
 
-[1]: [Apache httpd](http://httpd.apache.org/)
+[1]: http://httpd.apache.org/
 
 [2]: [tiny/turbo/throttling HTTP server](http://acme.com/software/thttpd/)
 
