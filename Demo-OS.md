@@ -1,4 +1,7 @@
-# Demo OS: Installer, Runtime and Diag
+<!---
+   Copyright (C) 2014-2015 Curt Brune <curt@cumulusnetworks.com>
+   SPDX-License-Identifier:     GPL-2.0
+-->
 
 The demo OS installer and runtime illustrate a number of ONIE
 concepts, useful for OS vendors creating their own ONIE-compatible
@@ -12,22 +15,26 @@ installers:
 >
 > The ONIE binary must previously be installed on the machine. See the `INSTALL` file for details.
 
-Building the Demo Installer
----------------------------
+## Building the Demo Installer
 
-To compile the demo installer, first change directories to `build-config` and then type `make MACHINE=<platform> demo`, specifying the target machine. For example:
+To compile the demo installer, first change directories to
+`build-config` and then type `make MACHINE=<platform> demo`,
+specifying the target machine. For example:
 
     $ cd build-config
     $ make -j4 MACHINE=<platform> demo
 
-When compilation finishes, the demo installer is located in `build/images/demo-installer-<platform>.bin`.
+When compilation finishes, the demo installer is located in
+`build/images/demo-installer-<platform>.bin`.
 
-Using the Installer with ONIE
------------------------------
+## Using the Installer with ONIE
 
-The installer needs to be located where the ONIE discovery mechanisms can find it. See quick\_start\_guide for more on the discovery mechanisms and usage models.
+The installer needs to be located where the ONIE discovery mechanisms
+can find it. See quick\_start\_guide for more on the discovery
+mechanisms and usage models.
 
-For a quick lab demo, the IPv6 neighbor discovery method is described next.
+For a quick lab demo, the IPv6 neighbor discovery method is described
+next.
 
 > **note**
 >
@@ -37,7 +44,8 @@ For a quick lab demo, the IPv6 neighbor discovery method is described next.
 
 Assume the root of the HTTP server is `/var/www`.
 
-Copy the demo installer to the HTTP server root, using the name `onie-installer-<platform>-<arch>`:
+Copy the demo installer to the HTTP server root, using the name
+`onie-installer-<platform>-<arch>`:
 
     $ cp build/images/demo-installer-<platform>.bin /var/www/onie-installer-<platform>-<arch>
 
@@ -45,9 +53,13 @@ Currently the only supported `<arch>` are `powerpc` and `x86_64`.
 
 ### Powering on the Network Switch
 
-When the switch powers up, ONIE will run and attempt to find an installer. One of the methods is to look for a file named `onie-installer-<platform>-<arch>` on all of the switch's IPv6 neighbors.
+When the switch powers up, ONIE will run and attempt to find an
+installer. One of the methods is to look for a file named
+`onie-installer-<platform>-<arch>` on all of the switch's IPv6
+neighbors.
 
-Using the Freescale P2020RDB-PCA reference platform as an example, the default installer name would be:
+Using the Freescale P2020RDB-PCA reference platform as an example, the
+default installer name would be:
 
     onie-installer-fsl_p2020rdbpca-powerpc
 
@@ -69,16 +81,17 @@ The serial console output should now look like:
 
 ONIE will find the demo installer and run it. After that, the machine will reboot into the demo OS.
 
-Demo Network Operating System
------------------------------
+## Demo Network Operating System
 
-After the install, the system will reboot and you should see something like:
+After the install, the system will reboot and you should see something
+like:
 
     Welcome to the <platform> platform.
 
     Please press Enter to activate this console. 
 
-Press the Enter key to get a root prompt on the machine. You should see something like:
+Press the `Enter` key to get a root prompt on the machine. You should
+see something like:
 
     Welcome to the xyz_123 platform.
     PLATFORM-OS:/ # 
@@ -87,11 +100,14 @@ The example OS is running BusyBox, so feel free to look around.
 
 ### Re-installing or Installing a Different OS
 
-If you want to install a new operating system, you can re-run the ONIE installation process. The demo NOS has a command to do just that:
+If you want to install a new operating system, you can re-run the ONIE
+installation process. The demo NOS has a command to do just that:
 
     PLATFORM-OS:/ # install
 
-This command will reboot the machine and the ONIE install process will run again. You would do this, for example, when you want to change operating systems.
+This command will reboot the machine and the ONIE install process will
+run again. You would do this, for example, when you want to change
+operating systems.
 
 > **warning**
 >
@@ -99,11 +115,13 @@ This command will reboot the machine and the ONIE install process will run again
 
 ### Uninstalling to Wipe the Machine Clean
 
-If you want to wipe the machine clean, removing all of the operating system, use the `uninstall` command:
+If you want to wipe the machine clean, removing all of the operating
+system, use the `uninstall` command:
 
     PLATFORM-OS:/ # uninstall
 
-This command will reboot the machine and ONIE will erase the available NOR flash and mass storage devices.
+This command will reboot the machine and ONIE will erase the available
+NOR flash and mass storage devices.
 
 > **warning**
 >
@@ -111,7 +129,9 @@ This command will reboot the machine and ONIE will erase the available NOR flash
 
 ### Rescue Boot
 
-ONIE has a rescue boot mode, where you can boot into the ONIE environment and troubleshoot. The discovery and installer mechanisms do not run while in rescue mode:
+ONIE has a rescue boot mode, where you can boot into the ONIE
+environment and troubleshoot. The discovery and installer mechanisms
+do not run while in rescue mode:
 
     PLATFORM-OS:/ # rescue
 
@@ -119,7 +139,8 @@ This command will reboot the machine and ONIE will enter rescue mode.
 
 ### Updating ONIE
 
-If you want to upgrade the ONIE version on the system, use the `update` command. This will restart the machine in ONIE update mode:
+If you want to upgrade the ONIE version on the system, use the
+`update` command. This will restart the machine in ONIE update mode:
 
     PLATFORM-OS:/ # update
 
@@ -132,21 +153,21 @@ The demo installer and OS source code is laid out as follows:
 
     onie/demo
     ├── installer
-    │   ├── install.sh
-    │   └── sharch_body.sh
+    │   ├── install.sh
+    │   └── sharch_body.sh
     └── os
         ├── default
-        │   ├── bin
-        │   │   ├── install
-        │   │   ├── rescue
-        │   │   ├── uninstall
-        │   │   └── update
-        │   └── etc
-        │       ├── init.d
-        │       │   └── demo.sh
-        │       ├── profile
-        │       └── rc3.d
-        │           └── S99demo.sh -> ../init.d/demo.sh
+        │   ├── bin
+        │   │   ├── install
+        │   │   ├── rescue
+        │   │   ├── uninstall
+        │   │   └── update
+        │   └── etc
+        │       ├── init.d
+        │       │   └── demo.sh
+        │       ├── profile
+        │       └── rc3.d
+        │           └── S99demo.sh -> ../init.d/demo.sh
         └── install
 
 | Directory  | Purpose                                    |
@@ -159,42 +180,11 @@ A machine-specific configuration file is also required:
 
     machine/<platform>/demo/platform.conf
 
-This contains instructions specific to the machine needed by the installer.
+This contains instructions specific to the machine needed by the
+installer.
 
-To understand how the self-extracting installer image is generated see these source files:
+To understand how the self-extracting installer image is generated see
+these source files:
 
     build-config/make/demo.make
     build-config/scripts/mkdemo.sh
-
-Demo Diagnostic OS Installer
-============================
-
-The ONIE distribution also comes with a demonstration *diagnostic* installer. This is an installer that illustrates how to write an installer for a diagnostic image as discussed in hw\_diag.
-
-The demo diag OS installer illustrates a number of concepts, useful for hardware vendors creating their own hardware diagnostic installers:
-
--   Where the diag image resides in the system
--   How to boot the diagnostic image from ONIE
--   Other architecture specific requirements for diagnostic images
-
-Building the Demo Diag OS Installer
------------------------------------
-
-Building the demo diag OS installer follows the same mechanism described in the demo\_building section. Just build the `demo` target.
-
-This Makefile target will build **both** the demo OS installer and the demo diagnostic OS installer. When compilation finishes, the demo diagnostic OS installer is located in `build/images/demo-diag-installer-<platform>.bin`.
-
-Installing the Demo Diag Installer
-----------------------------------
-
-Install the demo diagnostic OS the same way you install any other ONIE OS installer.
-
-> **note**
->
-> The order of operations in the factory for installing a diag
-
-> on a new machine must follow:
->
-> 1.  Install ONIE
-> 2.  Install the diagnostic OS
-
