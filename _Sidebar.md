@@ -2,6 +2,7 @@
 * [[Home]]
 * [[FAQ]]
 * [[Overview]]
+* [[Quick Start Guide]]
 * [[CLI Reference]]
 * [[Demo OS]]
 * [[Demo Diag]]
