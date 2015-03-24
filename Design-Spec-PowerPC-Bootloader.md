@@ -274,7 +274,7 @@ ONIE defines and uses the following U-Boot variables:
     run nos_bootcmd;
     run onie_bootcmd
 
-** Use / Meaning **
+**Use / Meaning**
 
 Called by U-Boot every boot. Configured at ONIE compile time and never touched again.
 
@@ -287,7 +287,7 @@ Called by U-Boot every boot. Configured at ONIE compile time and never touched a
       run onie_bootcmd;
     fi;
 
-** Use / Meaning **
+**Use / Meaning**
 
 Called by `bootcmd` every boot. Checks the `onie_boot_reason` variable
 and, if set, U-Boot loads the ONIE kernel with the contents of
@@ -299,7 +299,7 @@ and, if set, U-Boot loads the ONIE kernel with the contents of
 
     [Not Set]
 
-** Use / Meaning **
+**Use / Meaning**
 
 See `check_boot_reason above`.  The current reboot commands understood
 by ONIE are:
