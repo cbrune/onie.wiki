@@ -1,3 +1,35 @@
+<!---
+   Copyright (C) 2013-2015 Curt Brune <curt@cumulusnetworks.com>
+   Copyright (C) 2013 Pete Bratach <pete@cumulusnetworks.com>
+   SPDX-License-Identifier:     GPL-2.0
+-->
+
+## Table of Contents
+
+* [Quick Start Guide -- ONIE By Example](#quick-start-guide----onie-by-example)
+* [Installing using a USB thumb drive](#installing-using-a-usb-thumb-drive)
+* [Installing over the Network](#installing-over-the-network)
+  * [Installing and Configuring the HTTP Server](#installing-and-configuring-the-http-server)
+  * [Copying the NOS Installer Image to the HTTP Server](#copying-the-nos-installer-image-to-the-http-server)
+  * [Testing the NOS Installer Download from the HTTP Server](#testing-the-nos-installer-download-from-the-http-server)
+* [Directly Connected Scenario](#directly-connected-scenario)
+* [L2 Connected Scenario](#l2-connected-scenario)
+* [Basic DHCP Scenario 1 (Specify Installer Image URL)](#basic-dhcp-scenario-1-specify-installer-image-url)
+* [Basic DHCP Scenario 2 (Domain Name Server)](#basic-dhcp-scenario-2-domain-name-server)
+* [Layer 3 Network Scenario](#layer-3-network-scenario)
+* [Advanced DHCP (Match Vendor Class Identifier)](#advanced-dhcp-match-vendor-class-identifier)
+* [Advanced DHCP 2 (VIVSO)](#advanced-dhcp-2-vivso)
+* [HTTP Headers and Scripting](#http-headers-and-scripting)
+* [Debugging an Installation](#debugging-an-installation)
+  * [Verify Web Server Configuration](#verify-web-server-configuration)
+  * [Try Direct Connection](#try-direct-connection)
+  * [Inspect DHCP Server Logs](#inspect-dhcp-server-logs)
+  * [Use TCPDUMP](#use-tcpdump)
+  * [Simplify DHCP Configuration](#simplify-dhcp-configuration)
+  * [Add a Remote Syslog Server](#add-a-remote-syslog-server)
+  * [Log In to the Target Switch](#log-in-to-the-target-switch)
+  * [Connect to the Serial Console](#connect-to-the-serial-console)
+
 ## Quick Start Guide -- ONIE By Example
 
 ONIE supports a number of methods for locating a Network Operating
