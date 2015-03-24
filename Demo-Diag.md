@@ -32,9 +32,8 @@ OS installer.
 
 > **Note**
 >
-> The order of operations in the factory for installing a diag
-
-> on a new machine must follow:
+> The order of operations in the factory for installing a diag on a
+> new machine must follow:
 >
 > 1.  Install ONIE
 > 2.  Install the diagnostic OS

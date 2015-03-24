@@ -1,7 +1,7 @@
 [[images/ONIE-logo-green-160x60.png]]
 * [[Home]]
 * [[FAQ]]
-* [[CLI-Reference]]
+* [[CLI Reference]]
 * [[Demo OS]]
 * [[Demo Diag]]
 * [[Release Cycle]]
