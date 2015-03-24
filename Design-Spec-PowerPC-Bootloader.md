@@ -266,42 +266,51 @@ the kernel command line when booting a kernel.
 
 ONIE defines and uses the following U-Boot variables:
 
+#### Variable: bootcmd
 
-| Variable Name | Default Value | Use / Meaning |
-|---------------|---------------|---------------|
->
-> widths  
-> 1, 1, 2
->
-> delim  
-> %
->
-> `bootcmd` % ":
->
->     run check_boot_reason;
->     run nos_bootcmd;
->     run onie_bootcmd
->
-> "% " Called by U-Boot every boot. Configured at ONIE compile time and never touched again."
->
-> `check_boot_reason` % ":
->
->     if test -n $onie_boot_reason; then
->       setenv onie_bootargs boot_reason=$onie_boot_reason;
->       run onie_bootcmd;
->     fi;
->
-> "% " Called by `bootcmd` every boot. Checks the `onie_boot_reason` variable and, if set, U-Boot loads the ONIE kernel with the contents of `$onie_boot_reason` added to the kernel command line arguments."
->
-> `onie_boot_reason` % "[Not Set]"% " See `check_boot_reason above`. The current reboot commands understood by ONIE are:
->
-> > 1.  `install` – Boot ONIE and rerun the ODE application.
-> > 2.  `uninstall` – Boot ONIE in uninstall mode, which erases everything from the system, except U-Boot and ONIE.
-> > 3.  `rescue` – Boot ONIE in rescue mode for debug purposes.
-> > 4.  `update` – Boot ONIE in ONIE self-update mode, which looks for and installs a new version of ONIE.
->
-> "
->
+**Default Value**
+
+    run check_boot_reason;
+    run nos_bootcmd;
+    run onie_bootcmd
+
+** Use / Meaning **
+
+Called by U-Boot every boot. Configured at ONIE compile time and never touched again.
+
+#### Variable: check_boot_reason
+
+**Default Value**
+
+    if test -n $onie_boot_reason; then
+      setenv onie_bootargs boot_reason=$onie_boot_reason;
+      run onie_bootcmd;
+    fi;
+
+** Use / Meaning **
+
+Called by `bootcmd` every boot. Checks the `onie_boot_reason` variable
+and, if set, U-Boot loads the ONIE kernel with the contents of
+`$onie_boot_reason` added to the kernel command line arguments.
+
+#### Variable: onie_boot_reason
+
+**Default Value**
+
+    [Not Set]
+
+** Use / Meaning **
+
+See `check_boot_reason above`.  The current reboot commands understood
+by ONIE are:
+
+1.  `install` – Boot ONIE and rerun the ODE application.
+1.  `uninstall` – Boot ONIE in uninstall mode, which erases everything
+    from the system, except U-Boot and ONIE.
+1.  `rescue` – Boot ONIE in rescue mode for debug purposes.
+1.  `update` – Boot ONIE in ONIE self-update mode, which looks for and
+    installs a new version of ONIE.
+
 > `nos_bootcmd` % [Not Set]% "This is the variable an NOS vendor sets to control their boot process. When set, it is expected that the NOS vendor's init loads an NOS and does not return. If the NOS vendor init fails or returns for whatever reason, execution falls through to loading ONIE."
 >
 > `onie_bootcmd` % ":
