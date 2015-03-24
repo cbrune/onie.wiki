@@ -4,6 +4,19 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Build Instructions](#build-instructions)
+  * [Machine Definition Files](#machine-definition-files)
+  * [Preparing a New Build Machine](#preparing-a-new-build-machine)
+  * [Cross-Compiler Toolchain](#cross-compiler-toolchain)
+  * [Cross-Compiling ONIE](#cross-compiling-onie)
+  * [Installing the ONIE Binary](#installing-the-onie-binary)
+* [Source Code Description](#source-code-description)
+  * [Source Code Layout](#source-code-layout)
+  * [Machine Definition Directory](#machine-definition-directory)
+  * [rootconf Directory](#rootconf-directory)
+
 ## Build Instructions
 
 ### Machine Definition Files
@@ -12,13 +25,7 @@ In order to compile ONIE for a particular platform, you need the
 platform's machine definition, located in
 `$ONIE_ROOT/machine/<platform>`.
 
-If you received a machine definition tarball separately, you must
-first untar it in the `$ONIE_ROOT` directory. For example:
-
-    $ cd onie
-    $ tar xJf /path/to/tarball/onie-<platform>.tar.xz
-
-See the README file in `machine/<platform>` for additional information
+See the INSTALL file in `machine/<platform>` for additional information
 about a particular platform.
 
 ### Preparing a New Build Machine
