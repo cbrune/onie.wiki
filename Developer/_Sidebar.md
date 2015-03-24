@@ -1,3 +1,0 @@
-[[images/ONIE-logo-green-160x60.png]]
-* [[Home]]
-Developer side bar ...

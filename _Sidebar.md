@@ -4,6 +4,7 @@
 * [[Overview]]
 * [[Quick Start Guide]]
 * [[CLI Reference]]
+* [[Building ONIE]]
 * [[Demo OS]]
 * [[Demo Diag]]
 * [[Release Cycle]]
