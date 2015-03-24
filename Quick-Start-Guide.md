@@ -60,7 +60,7 @@ Before continuing, the following resources must be set up:
 ### Installing and Configuring the HTTP Server
 
 Download and install your favorite HTTP server (
-[Apache httpd](http://httpd.apache.org/) [NGINX](http://nginx.org/)).
+[Apache](http://httpd.apache.org/), [NGINX](http://nginx.org/)).
 
 The examples in this guide assume Apache httpd is installed on a Linux
 machine with the default configuration options. The document root of
@@ -177,8 +177,10 @@ The DHCP server provides the following information:
 - IP address for the target switch from a pool of IP addresses
 - URL of the installer image on the Web server
 
-Below is a sample from a `dhcpd.conf` file for an ISC DHCP server [5]
-[6]. For more information on how ONIE uses DHCP options, see the
+Below is a sample from a `dhcpd.conf` file for an
+[ISC DHCP Server](http://www.isc.org/downloads/dhcp/).  See also
+[ISC DHCP Server Options](http://www.ipamworldwide.com/dhcp-options/isc-dhcpv4-options.html). For
+more information on how ONIE uses DHCP options, see the
 onie\_dhcp\_requests section:
 
     subnet 203.0.113.0 netmask 255.255.255.0 {
@@ -575,11 +577,6 @@ If all else fails, you can connect to the serial console of the target
 switch. ONIE uses a baud rate of 115200.
 
 **Footnotes**
-
-[3] [wget http download](http://linux.die.net/man/1/wget)
-
-<a name="_4"></a>
-[4] [curl http download](http://linux.die.net/man/1/curl)
 
 [5] [ISC DHCP Server](http://www.isc.org/downloads/dhcp/)
 
