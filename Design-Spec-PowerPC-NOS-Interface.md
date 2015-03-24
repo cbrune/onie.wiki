@@ -4,6 +4,18 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [PowerPC Interface Details](#powerpc-interface-details)
+* [PowerPC Adding Kernel Command Arguments](#powerpc-adding-kernel-command-arguments)
+* [PowerPC NOS Interface](#powerpc-nos-interface)
+  * [PowerPC NOS Installer](#powerpc-nos-installer)
+  * [PowerPC Reinstalling or Installing a Different NOS](#powerpc-reinstalling-or-installing-a-different-nos)
+  * [PowerPC NOS Uninstall](#powerpc-nos-uninstall)
+  * [PowerPC Rescue and Recovery](#powerpc-rescue-and-recovery)
+  * [PowerPC Updating and Embedding ONIE](#powerpc-updating-and-embedding-onie)
+* [PowerPC Hardware Diagnostics InterfaceOptional](#powerpc-hardware-diagnostics-interface-optional)
+
 ## PowerPC Interface Details
 
 This section describes the PowerPC-specific methods used to implement
