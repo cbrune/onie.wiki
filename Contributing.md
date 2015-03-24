@@ -4,6 +4,17 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Contributing to ONIE](#contributing-to-onie)
+  * [Open Source Development Process](#open-source-development-process)
+* [General Patching Philosophy](#general-patching-philosophy)
+* [Patching ONIE Using stgit](#patching-onie-using-stgit)
+  * [Background](#background)
+  * [U-Boot Patch Files](#u-boot-patch-files)
+  * [Patching U-Boot](#patching-u-boot)
+  * [Wrapping Up](#wrapping-up)
+
 ## Contributing to ONIE
 
 This section describes how to participate in the ONIE project.
