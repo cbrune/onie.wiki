@@ -4,6 +4,17 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Switch Hardware Requirements](#switch-hardware-requirements)
+* [Board EEPROM Information Format](#board-eeprom-information-format)
+  * [Definition of the TlvInfo EEPROM Format](#definition-of-the-tlvinfo-eeprom-format)
+  * [Type Code Values](#type-code-values)
+  * [Note about MAC Addresses](#note-about-mac-addresses)
+* [Hardware Face Plate and FRU Numbering](#hardware-face-plate-and-fru-numbering)
+* [Hardware Documentation](#hardware-documentation)
+* [Asset Tracking and Labeling](#asset-tracking-and-labeling)
+
 ## Switch Hardware Requirements
 
 ONIE has modest hardware requirements. The NOS definitely has
@@ -213,4 +224,4 @@ labels:
 Following these requirements will improve the operational experience
 of the end customer.
 
-#### [[&lt;&lt; Previous: Overview|Design-Spec-Overview]] | [[Next: HW Requirements >>|Design-Spec-HW-Requirements]]
+#### [[&lt;&lt; Previous: Overview|Design-Spec-Overview]] | [[Next: SW Linux Kernel >>|Design-Spec-SW-Linux-Kernel]]
