@@ -59,7 +59,7 @@ Before continuing, the following resources must be set up:
 
 ### Installing and Configuring the HTTP Server
 
-Download and install your favorite HTTP server [ [1](#1) ] [2].
+Download and install your favorite HTTP server [[1](#1)] [2].
 
 The examples in this guide assume Apache httpd is installed on a Linux
 machine with the default configuration options. The document root of
