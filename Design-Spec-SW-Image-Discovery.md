@@ -476,4 +476,4 @@ See nos\_interface for more about the NOS installer.
 <a name="_1"/>
 [1] Try to intrepret the bootfile as a URL. This is a small abuse of the TFTP bootfile option, which has a precedent in other loading schemes such as [iPXE](http://ipxe.org/howto/dhcpd).
 
-#### [[&lt;&lt; Previous: Linux Kernel|Design-Spec-SW-Linux-Kernel]] | [[Next: NOS Interface >>|Design-Spec-SW-NOS-Interface]]
+[[&lt;&lt; Previous: Linux Kernel|Design-Spec-SW-Linux-Kernel]] | [[Next: NOS Interface >>|Design-Spec-SW-NOS-Interface]]

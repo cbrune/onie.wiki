@@ -47,4 +47,4 @@ installation environment.
     - SDHC
     - SATA
 
-#### [[&lt;&lt; Previous: HW Requirements|Design-Spec-HW-Requirements]] | [[Next: Image Discovery >>|Design-Spec-SW-Image-Discovery]]
+[[&lt;&lt; Previous: HW Requirements|Design-Spec-HW-Requirements]] | [[Next: Image Discovery >>|Design-Spec-SW-Image-Discovery]]

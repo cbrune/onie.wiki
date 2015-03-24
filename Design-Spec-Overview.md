@@ -65,4 +65,4 @@ Alertnate image formats: [PDF](images/onie-fsm.pdf)
 The states and transitions are thoroughly discussed in subsequent
 sections.
 
-#### [[Next: HW Requirements >>|Design-Spec-HW-Requirements]]
+[[Next: HW Requirements >>|Design-Spec-HW-Requirements]]

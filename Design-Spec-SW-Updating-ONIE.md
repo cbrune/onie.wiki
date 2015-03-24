@@ -54,4 +54,4 @@ Another difference is when using DHCP dhcp\_vivso, you must set option
 Also, as described in nos\_intf\_rescue, you can use the
 `onie-self-update` command to specify an updater URL from rescue mode.
 
-#### [[&lt;&lt; Previous: NOS Interface|Design-Spec-SW-NOS-Interface]] | [[Next: HW Diagnostics >>|Design-Spec-HW-Diagnostics]]
+[[&lt;&lt; Previous: NOS Interface|Design-Spec-SW-NOS-Interface]] | [[Next: HW Diagnostics >>|Design-Spec-HW-Diagnostics]]

@@ -29,4 +29,4 @@ Also to assist in creating a diag image the ONIE distribution provides
 a demonstration diagnostic image installer. See the demo\_diag\_os
 section for more information.
 
-#### [[&lt;&lt; Previous: Updating ONIE|Design-Spec-SW-Updating-ONIE]] | [[Next: PowerPC HW Requirements >>|Design-Spec-PowerPC-HW-Requirements]]
+[[&lt;&lt; Previous: Updating ONIE|Design-Spec-SW-Updating-ONIE]] | [[Next: PowerPC HW Requirements >>|Design-Spec-PowerPC-HW-Requirements]]

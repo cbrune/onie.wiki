@@ -224,4 +224,4 @@ labels:
 Following these requirements will improve the operational experience
 of the end customer.
 
-#### [[&lt;&lt; Previous: Overview|Design-Spec-Overview]] | [[Next: Linux Kernel >>|Design-Spec-SW-Linux-Kernel]]
+[[&lt;&lt; Previous: Overview|Design-Spec-Overview]] | [[Next: Linux Kernel >>|Design-Spec-SW-Linux-Kernel]]
