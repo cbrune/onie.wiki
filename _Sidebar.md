@@ -1,3 +1,3 @@
 * [[Home]]
-* [FAQ](/FAQ)
-* [Glossary](/Glossary)
+* [[FAQ]]
+* [[Glossary]]
