@@ -6,6 +6,7 @@
 * [[CLI Reference]]
 * [[Specification/Overview|Design-Spec-Overview]]
 * [[Specification/Hardware Requirements|Design-Spec-HW-Requirements]]
+* [[Specification/Software Linux Kernel|Design-Spec-SW-Linux-Kernel]]
 * [[Developers/Building|Building-ONIE]]
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]
