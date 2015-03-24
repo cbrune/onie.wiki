@@ -3,7 +3,7 @@
 ## Open Network Install Environment
 
 ONIE is a small operating system, pre-installed as firmware on bare
-metal network switchs, that provides an environment for automated
+metal network switches, that provides an environment for automated
 provisioning.
 
 ## OCP Wiki
