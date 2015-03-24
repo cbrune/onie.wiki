@@ -4,6 +4,26 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [PowerPC Boot Loader](#powerpc-boot-loader)
+* [NOR Flash Memory Layout](#nor-flash-memory-layout)
+* [Platform-Dependent Hardware Initialization](#platform-dependent-hardware-initialization)
+  * [Environment Variables: consoledev, oniestart and oniesz.b](#environment-variables-consoledev-oniestart-and-onieszb)
+  * [Environment Variables: platform and vendor_id](#environment-variables-platform-and-vendor_id)
+  * [Environment Variable: serial#](#environment-variable-serial)
+  * [Environment Variable: eth_addr](#environment-variable-eth_addr)
+* [Platform-Independent U-Boot Features](#platform-independent-u-boot-features)
+  * [Platform-Independent Environment Variables](#platform-independent-environment-variables)
+    * [Variable: bootcmd](#variable-bootcmd)
+    * [Variable: check_boot_reason](#variable-check_boot_reason)
+    * [Variable: onie_boot_reason](#variable-onie_boot_reason)
+    * [Variable: nos_bootcmd](#variable-nos_bootcmd)
+    * [Variable: onie_bootcmd](#variable-onie_bootcmd)
+    * [Variable: onie_args](#variable-onie_args)
+    * [Variable: onie_platformargs](#variable-onie_platformargs)
+    * [Variable: onie_debugargs](#variable-onie_debugargs)
+
 ## PowerPC Boot Loader
 
 On PowerPC platforms, U-Boot provides the startup environment for
