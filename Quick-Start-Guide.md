@@ -59,8 +59,8 @@ Before continuing, the following resources must be set up:
 
 ### Installing and Configuring the HTTP Server
 
-Download and install your favorite HTTP server (
-[Apache](http://httpd.apache.org/), [NGINX](http://nginx.org/)).
+Download and install your favorite HTTP server
+([Apache](http://httpd.apache.org/), [NGINX](http://nginx.org/)).
 
 The examples in this guide assume Apache httpd is installed on a Linux
 machine with the default configuration options. The document root of
@@ -262,9 +262,11 @@ replies with the installer image.
 
 > **Note**
 >
-> You can use BOOTP relay agents [7] to locate your DHCP server on a
-> different layer 2 network. Configuration of BOOTP realy agents is
-> beyond the scope of this document.
+> You can use
+> [BOOTP relay agents](http://tools.ietf.org/html/rfc2131.html) to
+> locate your DHCP server on a different layer 2
+> network. Configuration of BOOTP realy agents is beyond the scope of
+> this document.
 >
 
 ## Advanced DHCP (Match Vendor Class Identifier)
@@ -286,7 +288,9 @@ the string would be:
 The ISC DHCP server configuration file syntax contains basic string
 matching functionality that we can use to identify ONIE DHCP
 requests. By parsing this string, an appropriate image URL can be
-returned by the `default-url` DHCP option [8] [9].
+returned by the `default-url` DHCP option.  See also
+[dhcp-eval(5)](http://linux.die.net/man/5/dhcp-eval) and
+[dhcp-options(5)](http://linux.die.net/man/5/dhcp-options).
 
 The following DHCP stanzas differentiate between PowerPC ONIE-enabled
 switches from example vendors **VendorX** and **VendorY**:
@@ -575,14 +579,6 @@ see what is happening:
 
 If all else fails, you can connect to the serial console of the target
 switch. ONIE uses a baud rate of 115200.
-
-**Footnotes**
-
-[5] [ISC DHCP Server](http://www.isc.org/downloads/dhcp/)
-
-[6] [ISC DHCP Server Options](http://www.ipamworldwide.com/dhcp-options/isc-dhcpv4-options.html)
-
-[7] [RFC-2131 and BOOTP Relay Agent](http://tools.ietf.org/html/rfc2131.html)
 
 [8] [dhcp-eval(5)](http://linux.die.net/man/5/dhcp-eval)
 
