@@ -14,7 +14,7 @@
   * [PowerPC NOS Uninstall](#powerpc-nos-uninstall)
   * [PowerPC Rescue and Recovery](#powerpc-rescue-and-recovery)
   * [PowerPC Updating and Embedding ONIE](#powerpc-updating-and-embedding-onie)
-* [PowerPC Hardware Diagnostics Interface[Optional]](#powerpc-hardware-diagnostics-interface-optional)
+* [PowerPC Hardware Diagnostics Interface [Optional]](#powerpc-hardware-diagnostics-interface-optional)
 
 ## PowerPC Interface Details
 
