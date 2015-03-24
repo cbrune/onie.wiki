@@ -5,6 +5,7 @@
 
 ## Table of Contents
 
+* [Demonstration Operating System](#demonstration-operating-system)
 * [Building the Demo Installer](#building-the-demo-installer)
 * [Using the Installer with ONIE](#using-the-installer-with-onie)
   * [Installing and Setting Up an HTTP Server](#installing-and-setting-up-an-http-server-on-your-build-host)
@@ -15,6 +16,8 @@
   * [Rescue Boot](#rescue-boot)
   * [Updating ONIE](#updating-onie)
 * [Demo Source Code Layout](#demo-source-code-layout)
+
+## Demonstration Operating System
 
 The demo OS installer and runtime illustrate a number of ONIE
 concepts, useful for OS vendors creating their own ONIE-compatible
