@@ -8,6 +8,7 @@
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]
 * [[Developers/Porting Guide|Porting-Guide]]
+* [[Developers/Testing Guide|Testing-Guide]]
 * [[Demo OS]]
 * [[Demo Diag]]
 * [[Release Cycle]]
