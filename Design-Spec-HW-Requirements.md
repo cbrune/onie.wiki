@@ -213,4 +213,4 @@ labels:
 Following these requirements will improve the operational experience
 of the end customer.
 
-### [[\<- Previous: Overview|Design-Spec-Overview]] | [[Next: HW Requirements ->|Design-Spec-HW-Requirements]]
+#### [[\<\<\ Previous: Overview|Design-Spec-Overview]] | [[Next: HW Requirements \>\>|Design-Spec-HW-Requirements]]
