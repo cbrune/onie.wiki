@@ -10,6 +10,7 @@
 * [[Specification/Image Discovery|Design-Spec-SW-Image-Discovery]]
 * [[Specification/NOS Interface|Design-Spec-SW-NOS-Interface]]
 * [[Specification/Updating ONIE|Design-Spec-SW-Updating-ONIE]]
+* [[Specification/Hardware Diagnostics|Design-Spec-HW-Diagnostics]]
 * [[Developers/Building|Building-ONIE]]
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]
