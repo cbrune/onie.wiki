@@ -329,7 +329,8 @@ the `vendor-class-identifier` option.
 
 As an alternative to string matching on the `vendor-class-identifier`,
 ONIE also sends a Vendor-Identifying Vendor-Specific Information
-Option (VIVSO - DHCP option 125) [10].
+Option (VIVSO - DHCP option 125).  See
+[dhcp-options(5)](http://linux.die.net/man/5/dhcp-options).
 
 The VIVSO method is a more precise method of identifying the target
 switch, however, this method also requires a bit more configuration on
@@ -344,7 +345,8 @@ option with identifying fields set and the DHCP server responds with
 the URL field set.
 
 VIVSO is nothing more than encapsulating vendor specific options
-inside a standard DHCP option (option 125) [11].
+inside a standard DHCP option (option 125).  See
+[RFC-3925 and VIVSO](http://tools.ietf.org/html/rfc3925).
 
 In order for the ISC DHCP server to parse option 125, we have to
 define the fields and data types to use. Here is a snippet of the ISC
@@ -368,10 +370,11 @@ DHCP server configuration defining the fields that ONIE uses:
 
 *I told you this method required more configuration...*
 
-The number 42623 is a 32-bit IANA Enterprise Number used by ONIE to
-identify its name space [12]. Since VIVSO allows for multiple sets of
-vendor specific options, each set of options must be uniquely
-identified by a IANA enterprise number.
+The number 42623 is a 32-bit
+[IANA Enterprise Number](http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers)
+used by ONIE to identify its name space. Since VIVSO allows for
+multiple sets of vendor specific options, each set of options must be
+uniquely identified by a IANA enterprise number.
 
 The option space configuration should go into the `dhcpd.conf` file at
 the **global** level, outside of any class definitions.
@@ -579,10 +582,6 @@ see what is happening:
 
 If all else fails, you can connect to the serial console of the target
 switch. ONIE uses a baud rate of 115200.
-
-[8] [dhcp-eval(5)](http://linux.die.net/man/5/dhcp-eval)
-
-[9] [dhcp-options(5)](http://linux.die.net/man/5/dhcp-options)
 
 [10] [dhcp-options(5)](http://linux.die.net/man/5/dhcp-options)
 
