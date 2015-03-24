@@ -59,7 +59,7 @@ Before continuing, the following resources must be set up:
 
 ### Installing and Configuring the HTTP Server
 
-Download and install your favorite HTTP server [1] [2].
+Download and install your favorite HTTP server [1][1] [2][2].
 
 The examples in this guide assume Apache httpd is installed on a Linux
 machine with the default configuration options. The document root of
@@ -573,9 +573,9 @@ switch. ONIE uses a baud rate of 115200.
 
 **Footnotes**
 
-[1] [Apache httpd](http://httpd.apache.org/)
+[1]: [Apache httpd](http://httpd.apache.org/)
 
-[2] [tiny/turbo/throttling HTTP server](http://acme.com/software/thttpd/)
+[2]: [tiny/turbo/throttling HTTP server](http://acme.com/software/thttpd/)
 
 [3] [wget http download](http://linux.die.net/man/1/wget)
 
