@@ -88,8 +88,8 @@ Before proceeding, it is a good idea to double check the configuration
 of the Web server and the location of the NOS installer image. From
 another machine, try to download the NOS installer image. You could
 use a Web browser or a CLI command like
-[wget](http://linux.die.net/man/1/wget) or
-[curl](http://linux.die.net/man/1/curl).
+[`wget`](http://linux.die.net/man/1/wget) or
+[`curl`](http://linux.die.net/man/1/curl).
 
 The URLs to double check are:
 
@@ -584,7 +584,3 @@ see what is happening:
 
 If all else fails, you can connect to the serial console of the target
 switch. ONIE uses a baud rate of 115200.
-
-[13] [VIVSO work around discussion thread](https://lists.isc.org/pipermail/dhcp-users/2012-July/015793.html)
-
-[14] [tcpdump - dump traffic on a network](http://linux.die.net/man/8/tcpdump)
