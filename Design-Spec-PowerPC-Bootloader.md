@@ -311,31 +311,71 @@ by ONIE are:
 1.  `update` – Boot ONIE in ONIE self-update mode, which looks for and
     installs a new version of ONIE.
 
-> `nos_bootcmd` % [Not Set]% "This is the variable an NOS vendor sets to control their boot process. When set, it is expected that the NOS vendor's init loads an NOS and does not return. If the NOS vendor init fails or returns for whatever reason, execution falls through to loading ONIE."
->
-> `onie_bootcmd` % ":
->
->     echo Loading Open Network Install Environment ...;
->     echo Version: $onie_version ;
->     cp.b $onie_start $loadaddr ${onie_sz.b} &&
->       run onie_args && bootm ${loadaddr}#$platform
->
-> "% "Only called by U-Boot when the `nos_bootcmd` init script returns. This is the case on a bare metal machine fresh from the factory."
->
-> `onie_args` % `run onie_initargs onie_platformargs` % "Sets up kernel command line arguments when booting into ONIE."
->
-> `onie_initargs` % `setenv bootargs quiet console=$consoledev,$baudrate` % " Minimal set of kernel command line arguments necessary to boot a kernel."
->
-> `onie_platformargs` % ":
->
->     setenv bootargs $bootargs serial_num=${serial#}
->       eth_addr=$ethaddr vendor_id=$vendor_id
->       platform=$platform $onie_bootargs $onie_debugargs
->
-> "% "Appends additional, platform-specific variables to the kernel command line when booting ONIE."
->
-> `onie_bootargs` % [Not Set]% "Used by `check_boot_reason` to pass additional kernel arguments when booting ONIE."
->
-> `onie_debugargs` % [Not Set]% "For development and debug use to pass additional kernel arguments when booting ONIE."
+#### Variable: nos_bootcmd
+
+**Default Value**
+
+    [Not Set]
+
+**Use / Meaning**
+
+This is the variable an NOS vendor sets to control their boot
+process. When set, it is expected that the NOS vendor's init loads an
+NOS and does not return. If the NOS vendor init fails or returns for
+whatever reason, execution falls through to loading ONIE.
+
+#### Variable: onie_bootcmd
+
+**Default Value**
+
+    echo Loading Open Network Install Environment ...;
+    echo Version: $onie_version ;
+    cp.b $onie_start $loadaddr ${onie_sz.b} &&
+      run onie_args && bootm ${loadaddr}#$platform
+
+**Use / Meaning**
+
+Only called by U-Boot when the `nos_bootcmd` init script returns. This
+is the case on a bare metal machine fresh from the factory.
+
+#### Variable: onie_args
+
+**Default Value**
+
+    run onie_initargs onie_platformargs
+
+**Use / Meaning**
+
+Sets up kernel command line arguments when booting into ONIE.
+
+Minimal set of kernel command line arguments necessary to boot a
+kernel.
+
+#### Variable: onie_platformargs
+
+**Default Value**
+
+    setenv bootargs $bootargs serial_num=${serial#}
+      eth_addr=$ethaddr vendor_id=$vendor_id
+      platform=$platform $onie_bootargs $onie_debugargs
+
+**Use / Meaning**
+
+Appends additional, platform-specific variables to the kernel command
+line when booting ONIE.
+
+Used by `check_boot_reason` to pass additional kernel arguments when
+booting ONIE.
+
+#### Variable: onie_debugargs
+
+**Default Value**
+
+    [Not Set]
+
+**Use / Meaning**
+
+For development and debug use to pass additional kernel arguments when
+booting ONIE.
 
 #### [[&lt;&lt; Previous: PowerPC HW Requirements|Design-Spec-PowerPC-HW-Requirements]] | [[Next: PowerPC HW Requirements >>|Design-Spec-PowerPC-HW-Requirements]]
