@@ -6,6 +6,7 @@
 * [[CLI Reference]]
 * [[Developers/Building|Building ONIE]]
 * [[Developers/Debugging|Debugging]]
+* [[Developers/Contributing|Contributing]]
 * [[Demo OS]]
 * [[Demo Diag]]
 * [[Release Cycle]]
