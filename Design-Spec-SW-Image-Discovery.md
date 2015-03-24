@@ -4,6 +4,27 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Image Discovery and Execution](#image-discovery-and-execution)
+* [Platform Name and Identification](#platform-name-and-identification)
+* [Installer Discovery Methods](#installer-discovery-methods)
+  * [Default File Name Search Order](#default-file-name-search-order)
+  * [Static Configuration Method](#static-configuration-method)
+  * [Local File System Method](#local-file-system-method)
+  * [Ethernet Management Console Port Configuration](#ethernet-management-console-port-configuration)
+  * [DHCP Requests and Responses](#dhcp-requests-and-responses)
+    * [Vendor Class Identifier -- Option 60](#vendor-class-identifier----option-60)
+    * [User Class -- Option 77](#user-class----option-77)
+    * [Vendor-Identifying Vendor-Specific Information (VIVSO)](#vendor-identifying-vendor-specific-information-vivso)
+    * [Parameter Request List -- Option 55](#parameter-request-list----option-55)
+  * [HTTP Requests and HTTP Headers](#http-requests-and-http-headers)
+  * [Exact Installer URLs From DHCPv4](#exact-installer-urls-from-dhcpv4)
+  * [Partial Installer URLs](#partial-installer-urls)
+    * [TFTP Waterfall](#tftp-waterfall)
+    * [HTTP IPv6 Neighbors](#http-ipv6-neighbors)
+* [Execution Environment](#execution-environment)
+
 ## Image Discovery and Execution
 
 The primary responsibility of ONIE is to locate a network operating
@@ -257,7 +278,7 @@ options. ONIE requests the following options:
 | 42  | NTP Servers | ntp-servers | dotted quad | [2132](http://www.ietf.org/rfc/rfc2132.txt) | 10.0.1.2 |
 | 54  | DHCP Server Identifier | dhcp-server-identifier | dotted quad | [2132](http://www.ietf.org/rfc/rfc2132.txt) | 10.0.1.2 |
 | 66  | TFTP Server Name | tftp-server-name | string | [2132](http://www.ietf.org/rfc/rfc2132.txt) | behemoth01 (requires DNS) |
-| 67  | TFTP Bootfile Name | bootfile-name or filename | string | [2132](http://www.ietf.org/rfc/rfc2132.txt) | tftp/installer.sh |
+| 67  | TFTP Bootfile Name | bootfile-name or filename | string | [2132](http://www.ietf.org/rfc/rfc2132.txt) | srv/installer.sh |
 | 72  | HTTP Server IP | www-server | dotted quad | [2132](http://www.ietf.org/rfc/rfc2132.txt) | 10.0.1.251 |
 | 114 | Default URL | default-url | string | [3679](http://www.ietf.org/rfc/rfc3679.txt) | `http://server/path/installer` |
 | 150 | TFTP Server IP Address | next-server | dotted quad | [5859](http://www.ietf.org/rfc/rfc5859.txt) | 10.50.1.200 |
