@@ -326,9 +326,9 @@ conjunction with the default file names:
 | DHCP Options | Name | URL |
 |--------------|------|-----|
 | 67 | TFTP Bootfile | Contents of bootfile [[1](#_1)] |
-| 72 | HTTP Server IP | `http://$http\_server\_ip/${onie\_default\_installer\_names}` |
-| 66 | TFTP Server IP | `http://$tftp\_server\_ip/${onie\_default\_installer\_names}` |
-|66 | DHCP Server IP | `http://$dhcp\_server\_ip/${onie\_default\_installer\_names}` |
+| 72 | HTTP Server IP | `http://$http_server_ip/${onie_default_installer_names}` |
+| 66 | TFTP Server IP | `http://$tftp_server_ip/${onie_default_installer_names}` |
+|66 | DHCP Server IP | `http://$dhcp_server_ip/${onie_default_installer_names}` |
 
 #### TFTP Waterfall
 
