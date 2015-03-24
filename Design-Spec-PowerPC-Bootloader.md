@@ -140,7 +140,7 @@ In this example, the `vendor_id` is "12345" and the `platform` is
                                      vendor_model)
 ```
 
-### Environment Variable: serial#
+### Environment Variable: serial\#
 
 The serial number must reside in non-volatile storage, such as an
 EEPROM or a NOR flash sector dedicated to storing manufacturing
