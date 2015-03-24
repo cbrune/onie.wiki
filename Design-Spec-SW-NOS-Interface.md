@@ -4,6 +4,16 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Network Operating System Interface](#network-operating-system-interface)
+* [NOS Installer](#nos-installer)
+  * [System Information](#system-information)
+* [Reinstalling or Installing a Different NOS](#reinstalling-or-installing-a-different-nos)
+* [NOS Uninstall](#nos-uninstall)
+* [Rescue and Recovery](#rescue-and-recovery)
+* [Updating and Embedding ONIE](#updating-and-embedding-onie)
+
 ## Network Operating System Interface
 
 ONIE provides an environment for a network operating system (NOS) to
