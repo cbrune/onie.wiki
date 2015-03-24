@@ -4,7 +4,7 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
-## Glossary
+Some generally useful terms.
 
 Term | Definition
 ------------ | -------------

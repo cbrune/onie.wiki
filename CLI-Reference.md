@@ -3,13 +3,12 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
-# Command Line Reference
-
 This guide documents the ONIE command line interface.
 
 Except where noted all commands are available on all CPU
 architectures.
 
+<a name="onie-discovery-start" />
 ## `onie-discovery-start`
 
 ### SYNOPSIS
@@ -28,6 +27,7 @@ process.
 
 See cli\_onie\_discovery\_stop.
 
+<a name="onie-discovery-stop" />
 ## `onie-discovery-stop`
 
 ### SYNOPSIS
@@ -46,6 +46,7 @@ process.
 
 See cli\_onie\_discovery\_start.
 
+<a name="onie-nos-install" />
 ## `onie-nos-install`
 
 ### SYNOPSIS
@@ -83,6 +84,7 @@ Here are samples of the accepted URL types:
 
 See cli\_onie\_self\_update.
 
+<a name="onie-self-update" />
 ## `onie-self-update`
 
 ### SYNOPSIS
@@ -133,6 +135,7 @@ Here are samples of the accepted URL types:
 
 See cli\_onie\_nos\_install.
 
+<a name="onie-support" />
 ## `onie-support`
 
 ### SYNOPSIS
@@ -173,6 +176,7 @@ Use scp to copy the tarball to a remote host:
     tester@monster-04's password: 
     onie-support.tar.bz2                          100% 1353     1.3KB/s   00:00    
 
+<a name="onie-sysinfo" />
 ## `onie-sysinfo`
 
 ### SYNOPSIS
@@ -227,9 +231,9 @@ are simply symbolic links to the corresponding command listed above.
 
 Old Command Name | New Command Name
 ---------------- | -------------
-install\_url | cli\_onie\_nos\_install
-update\_url | cli\_onie\_self\_update
-support | cli\_onie\_support
+install_url | [onie-nos-install](#onie-nos-install)
+update_url | [onie-self-update](#onie-self-update)
+support | [onie-support](#onie-support)
 
 ## x86 Architecture Specific Commands
 
