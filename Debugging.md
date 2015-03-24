@@ -5,9 +5,11 @@
 
 ## Basic Debugging
 
-When developing new software for ONIE sometimes you need a little help.
+When porting ONIE to a new platform sometimes you need a little help.
 
-See also [[Debugging an Installation | Quick-Start-Guide#debugging-an-installation]].
+See also
+[[Debugging an Installation | Quick-Start-Guide#debugging-an-installation]]
+for help with debugging a NOS install.
 
 ### strace(1)
 
