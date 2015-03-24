@@ -4,6 +4,19 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Testing Guide](#testing-guide)
+* [ONIE Install Operations](#onie-install-operations)
+  * [Locally Attached Network Install](#locally-attached-network-install)
+  * [Locally Attached File System Install (USB Memory Stick)](#locally-attached-file-system-install-usb-memory-stick)
+* [ONIE / NOS Interface Commands](#onie--nos-interface-commands)
+  * [Install / Re-Provision](#install--re-provision)
+  * [Rescue Mode](#rescue-mode)
+  * [Uninstall](#uninstall)
+  * [ONIE Update](#onie-update)
+* [Testing Framework](#testing-framework)
+
 ## Testing Guide
 
 When porting ONIE to a new platform, use the tests in this section to
