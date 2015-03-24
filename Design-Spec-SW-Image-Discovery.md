@@ -232,8 +232,8 @@ Within this namespace, the following option codes are defined:
 
 | Option Code | Name | Type | Example |
 |-------------|------|------|---------|
-| 1 | Installer URL | string | \http://10.0.1.205/nos\_installer.bin |
-| 2 | Updater URL | string | \http://10.0.1.205/onie\_update.bin |
+| 1 | Installer URL | string | `http://10.0.1.205/nos_installer.bin` |
+| 2 | Updater URL | string | `http://10.0.1.205/onie_update.bin` |
 | 3 | Platform Name | string | VENDOR\_MACHINE |
 | 4 | CPU Architecture | string | x86\_64 |
 | 5 | Machine Revision | string | 0 |
