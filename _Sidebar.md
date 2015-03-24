@@ -4,6 +4,7 @@
 * [[Overview]]
 * [[Quick Start Guide]]
 * [[CLI Reference]]
+* [[Specification/Overview|Design-Spec-Overview]]
 * [[Developers/Building|Building-ONIE]]
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]
