@@ -1,3 +1,3 @@
-* [Home](/)
+* [[Home]]
 * [FAQ](/FAQ)
 * [Glossary](/Glossary)
