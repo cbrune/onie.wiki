@@ -131,8 +131,8 @@ the following HTTP requests looking for an installer image:
 
 > **Note**
 >
-> For the exact file names used for your specific hardware  
-> platform please contact your NOS vendor or your hardware vendor.
+> For the exact file names used for your specific hardware platform
+> please contact your NOS vendor or your hardware vendor.
 >
 
 A simple way to configure the Web server is to symlink (or rename) the
@@ -255,8 +255,8 @@ replies with the installer image.
 
 > **Note**
 >
-> For this scenario, the DHCP server must be in the same layer  
-> 2 network as the target switch. The Web server is free to reside in
+> For this scenario, the DHCP server must be in the same layer 2
+> network as the target switch. The Web server is free to reside in
 > any subnet reachable by the router.
 >
 
@@ -280,9 +280,9 @@ the string would be:
 
 > **Note**
 >
-> For the exact DHCP Vendor Class Identifier used for your  
-> specific hardware platform please contact your NOS vendor or your
-> hardware vendor.
+> For the exact DHCP Vendor Class Identifier used for your specific
+> hardware platform please contact your NOS vendor or your hardware
+> vendor.
 >
 
 The ISC DHCP server configuration file syntax contains basic string
@@ -310,9 +310,9 @@ the `vendor-class-identifier` option.
 
 > **Note**
 >
-> When debugging such constructs you may find it useful to  
-> sprinkle in some DHCP logging directives. For example, the following
-> `log()` directive placed **outside** the class stanza can help you
+> When debugging such constructs you may find it useful to sprinkle in
+> some DHCP logging directives. For example, the following `log()`
+> directive placed **outside** the class stanza can help you
 > understand what is going on:
 
     log(error, concat("vendor-class: ", substring(option vendor-class-identifier, 0, 11)));
