@@ -59,7 +59,8 @@ Before continuing, the following resources must be set up:
 
 ### Installing and Configuring the HTTP Server
 
-Download and install your favorite HTTP server [[1](#_1)] [2].
+Download and install your favorite HTTP server (
+[Apache httpd](http://httpd.apache.org/) [NGINX](http://nginx.org/)).
 
 The examples in this guide assume Apache httpd is installed on a Linux
 machine with the default configuration options. The document root of
@@ -86,7 +87,9 @@ look like this:
 Before proceeding, it is a good idea to double check the configuration
 of the Web server and the location of the NOS installer image. From
 another machine, try to download the NOS installer image. You could
-use a Web browser or a CLI command like `wget` ([3]) or `curl` ([4]).
+use a Web browser or a CLI command like
+[wget](http://linux.die.net/man/1/wget) or
+[curl](http://linux.die.net/man/1/curl).
 
 The URLs to double check are:
 
@@ -573,13 +576,9 @@ switch. ONIE uses a baud rate of 115200.
 
 **Footnotes**
 
-<a name="_1"></a>
-[1] [Apache httpd](http://httpd.apache.org/)
-
-[2] [tiny/turbo/throttling HTTP server](http://acme.com/software/thttpd/)
-
 [3] [wget http download](http://linux.die.net/man/1/wget)
 
+<a name="_4"></a>
 [4] [curl http download](http://linux.die.net/man/1/curl)
 
 [5] [ISC DHCP Server](http://www.isc.org/downloads/dhcp/)
