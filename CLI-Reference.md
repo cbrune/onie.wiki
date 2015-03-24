@@ -3,58 +3,33 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
-# Table of Contents
+## Table of Contents
 
 * [Command Line Reference](#command-line-reference)
   * [onie-discovery-start](#onie-discovery-start)
-    * [SYNOPSIS](#synopsis)
-    * [DESCRIPTION](#description)
-    * [SEE ALSO](#see-also)
   * [onie-discovery-stop](#onie-discovery-stop)
-    * [SYNOPSIS](#synopsis-1)
-    * [DESCRIPTION](#description-1)
-    * [SEE ALSO](#see-also-1)
   * [onie-nos-install](#onie-nos-install)
-    * [SYNOPSIS](#synopsis-2)
-    * [DESCRIPTION](#description-2)
-    * [EXAMPLES](#examples)
-    * [SEE ALSO](#see-also-2)
   * [onie-self-update](#onie-self-update)
-    * [SYNOPSIS](#synopsis-3)
-    * [DESCRIPTION](#description-3)
-    * [COMMAND LINE OPTIONS](#command-line-options)
-    * [EXAMPLES](#examples-1)
-    * [SEE ALSO](#see-also-3)
   * [onie-support](#onie-support)
-    * [SYNOPSIS](#synopsis-4)
-    * [DESCRIPTION](#description-4)
-    * [EXAMPLES](#examples-2)
   * [onie-sysinfo](#onie-sysinfo)
-    * [SYNOPSIS](#synopsis-5)
-    * [DESCRIPTION](#description-5)
-    * [COMMAND LINE OPTIONS](#command-line-options-1)
-    * [EXAMPLES](#examples-3)
 * [Deprecated Commands](#deprecated-commands)
 * [x86 Architecture Specific Commands](#x86-architecture-specific-commands)
   * [onie-boot-mode](#onie-boot-mode)
-    * [SYNOPSIS](#synopsis-6)
-    * [DESCRIPTION](#description-6)
-    * [COMMAND LINE OPTIONS](#command-line-options-2)
 
-# Command Line Reference
+## Command Line Reference
 
 This guide documents the ONIE command line interface.
 
 Except where noted all commands are available on all CPU
 architectures.
 
-## onie-discovery-start
+### onie-discovery-start
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-discovery-start`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 If the ONIE installer discovery process is not currently running this
 command will enable the discovery process.
@@ -62,17 +37,17 @@ command will enable the discovery process.
 See installer\_discovery for more about the installer discovery
 process.
 
-### SEE ALSO
+#### SEE ALSO
 
 See [onie-discovery-stop](#onie-discovery-stop)
 
-## onie-discovery-stop
+### onie-discovery-stop
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-discovery-stop`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 If the ONIE installer discovery process is currently running this
 command will disable the discovery process.
@@ -80,17 +55,17 @@ command will disable the discovery process.
 See installer\_discovery for more about the installer discovery
 process.
 
-### SEE ALSO
+#### SEE ALSO
 
 See [onie-discovery-start](#onie-discovery-start)
 
-## onie-nos-install
+### onie-nos-install
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-nos-install <image URL>`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 Download and execute an ONIE compatible network OS
 installer. Supported URL types:
@@ -105,7 +80,7 @@ command will also disable the discovery process.
 
 See installer\_discovery for more about the installer discovery process.
 
-### EXAMPLES
+#### EXAMPLES
 
 Here are samples of the accepted URL types:
 
@@ -117,17 +92,17 @@ Here are samples of the accepted URL types:
 
     ONIE# onie-nos-install /path/to/local/file/NOS-installer
 
-### SEE ALSO
+#### SEE ALSO
 
 See [onie-self-update](#onie-self-update)
 
-## onie-self-update
+### onie-self-update
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-self-update [-evh] <URL>`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 Download and execute an ONIE self-update installer. An ONIE
 self-update image will upgrade the ONIE software. Supported URL types:
@@ -140,7 +115,7 @@ self-update image will upgrade the ONIE software. Supported URL types:
 If the ONIE installer discovery process is currently running this
 command will also disable the discovery process.
 
-### COMMAND LINE OPTIONS
+#### COMMAND LINE OPTIONS
 
 Option | Description
 ------ | -------------
@@ -153,7 +128,7 @@ which will remove any existing GRUB configuration and OS. If you only
 want to update the ONIE kernel and initramfs, without disturbing the
 installed NOS, do not use the `-e` option.
 
-### EXAMPLES
+#### EXAMPLES
 
 Here are samples of the accepted URL types:
 
@@ -167,23 +142,23 @@ Here are samples of the accepted URL types:
 
     ONIE# onie-self-update -e /path/to/local/file/onie-updater
 
-### SEE ALSO
+#### SEE ALSO
 
 See [onie-nos-install](#onie-nos-install)
 
-## onie-support
+### onie-support
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-support <output_directory>`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 Create a tarball of *interesting* system information. This could be
 used by an installer to gather system info, saving it to document the
 install.
 
-### EXAMPLES
+#### EXAMPLES
 
 Here are examples of how to use this command:
 
@@ -211,19 +186,19 @@ Use scp to copy the tarball to a remote host:
     tester@monster-04's password: 
     onie-support.tar.bz2                          100% 1353     1.3KB/s   00:00    
 
-## onie-sysinfo
+### onie-sysinfo
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-sysinfo [-sevimrpcfdat]`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 Display ONIE system information, including CPU architecture, ONIE
 machine name, machine serial number, ONIE software version, eth0 MAC
 address, etc.
 
-### COMMAND LINE OPTIONS
+#### COMMAND LINE OPTIONS
 
 Option | Description
 ------ | -------------
@@ -241,7 +216,7 @@ Option | Description
 -d | ONIE build date
 -t | ONIE partition type
 
-### EXAMPLES
+#### EXAMPLES
 
 Display the ONIE build date:
 
@@ -258,7 +233,7 @@ Display all information:
     ONIE:/ # onie-sysinfo -a
     fake-serial-0123456789 00:04:9F:02:80:A4 2014.08-dirty 33118 fsl_p2020rdbpca 0 powerpc-fsl_p2020rdbpca-r0 powerpc 0 unknown 2014-10-08T13:50-0700
 
-# Deprecated Commands
+## Deprecated Commands
 
 The command names listed here are deprecated. They still exist, but
 are simply symbolic links to the corresponding command listed above.
@@ -269,22 +244,22 @@ install_url | [onie-nos-install](#onie-nos-install)
 update_url | [onie-self-update](#onie-self-update)
 support | [onie-support](#onie-support)
 
-# x86 Architecture Specific Commands
+## x86 Architecture Specific Commands
 
 The commands listed here only apply to x86 CPU machines.
 
-## onie-boot-mode
+### onie-boot-mode
 
-### SYNOPSIS
+#### SYNOPSIS
 
 `onie-boot-mode [-hvql] [-o install|rescue|uninstall|update|embed|none]`
 
-### DESCRIPTION
+#### DESCRIPTION
 
 Get or set the default GRUB boot entry. The default is to show the
 current default entry.
 
-### COMMAND LINE OPTIONS
+#### COMMAND LINE OPTIONS
 
 Option | Description
 ------ | -------------
