@@ -116,70 +116,27 @@ The following type codes are defined.
 
 | Type Code | Length   | Description      | Format                                                                                                 |
 |-----------|----------|------------------|--------------------------------------------------------------------------------------------------------|
-| 0x00      | None     | Reserved         | This type code is illegal and will never be used,                                                      |
-|           |          |                  | so that it will be easy to detect if a portion of                                                      |
-|           |          |                  | the EEPROM is erased.                                                                                  |
+| 0x00      | None     | Reserved         | This type code is illegal and will never be used, so that it will be easy to detect if a portion of the EEPROM is erased. |
 | 0x21      | Variable | Product Name     | An ASCII string containing the product name.                                                           |
-| 0x22      | Variable | Part Number      | An ASCII string containing the vendor's part                                                           |
-|           |          |                  | number for the device.                                                                                 |
-| 0x23      | Variable | Serial Number    | An ASCII string containing the serial number of                                                        |
-|           |          |                  | the device.                                                                                            |
-| 0x24      | 6 bytes  | MAC \#1 Base     | Six bytes containing the base MAC address for this                                                     |
-|           |          |                  | device. The first three bytes contain the OUI of                                                       |
-|           |          |                  | the assigning authority.                                                                               |
-| 0x25      | 19 bytes | Manufacture Date | An ASCII string that specifies when the device                                                         |
-|           |          |                  | was manufactured. The format of this string is:                                                        |
-|           |          |                  | MM/DD/YYYY HH:NN:SS where MM is the month (01-12),                                                     |
-|           |          |                  | DD is the day of the month (01-31), YYYY is the                                                        |
-|           |          |                  | year, HH is the hour (00-23), NN is the minute                                                         |
-|           |          |                  | (00-59), and SS is the second (00-59).                                                                 |
-| 0x26      | 1 byte   | Device Version   | A single byte indicating the version, or revision,                                                     |
-|           |          |                  | of the device.                                                                                         |
+| 0x22      | Variable | Part Number      | An ASCII string containing the vendor's part number for the device.                                    |
+| 0x23      | Variable | Serial Number    | An ASCII string containing the serial number of the device                                             |
+| 0x24      | 6 bytes  | MAC \#1 Base     | Six bytes containing the base MAC address for this device. The first three bytes contain the OUI of the assigning authority. |
+| 0x25      | 19 bytes | Manufacture Date | An ASCII string that specifies when the device was manufactured. The format of this string is: MM/DD/YYYY HH:NN:SS where MM is the month (01-12), DD is the day of the month (01-31), YYYY is the year, HH is the hour (00-23), NN is the minute (00-59), and SS is the second (00-59). |
+| 0x26      | 1 byte   | Device Version   | A single byte indicating the version, or revision, of the device. |
 | 0x27      | Variable | Label Revision   | An ASCII string containing the label revision.                                                         |
-| 0x28      | Variable | Platform Name    | An ASCII string which identifies a CPU subsystem                                                       |
-|           |          |                  | (CPU, architecture, DRAM, NOR flash). Very useful                                                      |
-|           |          |                  | when the CPU resides on a daughter card. Typically                                                     |
-|           |          |                  | this includes \<arch\>-\<machine\>-\<machine\_revision\>.                                              |
-| 0x29      | Variable | ONIE Version     | An ASCII string containing the version of the                                                          |
-|           |          |                  | ONIE software installed by the manufacturer.                                                           |
-| 0x2A      | 2 bytes  | Num MACs         | A two-byte big-endian unsigned integer describing                                                      |
-|           |          |                  | the number of sequential MAC addresses allocated                                                       |
-|           |          |                  | to this device, starting with the value specified                                                      |
-|           |          |                  | in the MAC \#1 Base TLV (code 0x2A). Valid values                                                      |
-|           |          |                  | for this field range from 1 to 65535.                                                                  |
-| 0x2B      | Variable | Manufacturer     | An ASCII string containing the name of the entity                                                      |
-|           |          |                  | that manufactured the device.                                                                          |
+| 0x28      | Variable | Platform Name    | An ASCII string which identifies a CPU subsystem (CPU, architecture, DRAM, NOR flash). Very useful when the CPU resides on a daughter card. Typically this includes \<arch\>-\<machine\>-\<machine\_revision\>. |
+| 0x29      | Variable | ONIE Version     | An ASCII string containing the version of the ONIE software installed by the manufacturer. |
+| 0x2A      | 2 bytes  | Num MACs         | A two-byte big-endian unsigned integer describing the number of sequential MAC addresses allocated to this device, starting with the value specified in the MAC \#1 Base TLV (code 0x2A). Valid values for this field range from 1 to 65535. |
+| 0x2B      | Variable | Manufacturer     | An ASCII string containing the name of the entity that manufactured the device. |
 | 0x2C      | 2 bytes  | Country Code     | A two-byte ASCII string containing the ISO 3166-1                                                      |
-|           |          |                  | [alpha-2 code](http://www.iso.org/iso/country_codes/iso_3166_code_lists/country_names_and_code_elements.htm)    |
-|           |          |                  | of the country where the device was manufactured.                                                      |
-| 0x2D      | Variable | Vendor           | The name of the vendor who contracted with the                                                         |
-|           |          |                  | manufacturer for the production of this device.                                                        |
-|           |          |                  | This is typically the company name on the outside                                                      |
-|           |          |                  | of the device.                                                                                         |
-| 0x2E      | Variable | Diag Version     | An ASCII string containing the version of the                                                          |
-|           |          |                  | diagnostic software.                                                                                   |
-| 0x2F      | Variable | Service Tag      | An ASCII string containing a vendor defined service                                                    |
-|           |          |                  | tag.                                                                                                   |
-| 0xFD      | Variable | Vendor Extension | This type code allows vendors to include extra                                                         |
-|           |          |                  | information that is specific to the vendor and                                                         |
-|           |          |                  | cannot be specified using the other type codes.                                                        |
-|           |          |                  | The format of this value field is a four byte                                                          |
-|           |          |                  | IANA enterprise number, followed by a vendor                                                           |
-|           |          |                  | defined string of bytes. The format of the string                                                      |
-|           |          |                  | of bytes is entirely up to the vendor, except                                                          |
-|           |          |                  | that it can be, at most, 255 bytes long, including                                                     |
-|           |          |                  | the [IANA enterprise number](http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers)    |
-|           |          |                  | If more space is needed, then multiple TLVs with                                                       |
-|           |          |                  | this type code can be used.                                                                            |
-| 0xFE      | 4 bytes  | CRC-32           | A four-byte CRC which covers the EEPROM contents                                                       |
-|           |          |                  | from the first byte of the EEPROM (the "T" in the                                                      |
-|           |          |                  | "TlvInfo" identification string) to the length                                                         |
-|           |          |                  | field of this TLV, inclusive. This CRC uses the                                                        |
-|           |          |                  | crc32 algorithm (see Python's `binascii.crc32()`                                                       |
-|           |          |                  | function).                                                                                             |
-| 0xFF      | None     | Reserved         | This type code is illegal and will never be used,                                                      |
-|           |          |                  | so that it will be easy to detect if a portion of                                                      |
-|           |          |                  | the EEPROM is erased.                                                                                  |
+|           |          |                  | [alpha-2 code](http://www.iso.org/iso/country_codes/iso_3166_code_lists/country_names_and_code_elements.htm) of the country where the device was manufactured. |
+| 0x2D      | Variable | Vendor           | The name of the vendor who contracted with the manufacturer for the production of this device. |
+|           |          |                  | This is typically the company name on the outside of the device. |
+| 0x2E      | Variable | Diag Version     | An ASCII string containing the version of the diagnostic software. |
+| 0x2F      | Variable | Service Tag      | An ASCII string containing a vendor defined service tag. |
+| 0xFD      | Variable | Vendor Extension | This type code allows vendors to include extra information that is specific to the vendor and cannot be specified using the other type codes.  The format of this value field is a four byte [IANA enterprise number](http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers), followed by a vendor defined string of bytes. The format of the string of bytes is entirely up to the vendor, except that it can be, at most, 255 bytes long, including the IANA enterprise number. If more space is needed, then multiple TLVs with this type code can be used. |
+| 0xFE      | 4 bytes  | CRC-32           | A four-byte CRC which covers the EEPROM contents from the first byte of the EEPROM (the "T" in the "TlvInfo" identification string) to the length field of this TLV, inclusive. This CRC uses the crc32 algorithm (see Python's `binascii.crc32()` function). |
+| 0xFF      | None     | Reserved         | This type code is illegal and will never be used, so that it will be easy to detect if a portion of the EEPROM is erased. |
 
 ### Note about MAC Addresses
 
