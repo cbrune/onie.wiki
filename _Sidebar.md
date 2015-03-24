@@ -11,6 +11,7 @@
 * [[Specification/NOS Interface|Design-Spec-SW-NOS-Interface]]
 * [[Specification/Updating ONIE|Design-Spec-SW-Updating-ONIE]]
 * [[Specification/Hardware Diagnostics|Design-Spec-HW-Diagnostics]]
+* [[Specification/PowerPC HW Requirements|Design-Spec-PowerPC-HW-Requirements]]
 * [[Developers/Building|Building-ONIE]]
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]
