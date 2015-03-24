@@ -30,7 +30,7 @@ diagnostic OS installer is located in
 Install the demo diagnostic OS the same way you install any other ONIE
 OS installer.
 
-> **note**
+> **Note**
 >
 > The order of operations in the factory for installing a diag
 

@@ -2,6 +2,6 @@
 * [[Home]]
 * [[FAQ]]
 * [[CLI-Reference]]
-* [[DEMO-OS]]
-* [[DEMO-Diag]]
+* [[Demo-OS]]
+* [[Demo-Diag]]
 * [[Glossary]]

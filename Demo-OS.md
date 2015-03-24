@@ -11,7 +11,7 @@ installers:
 -   The tools and environment available to an installer at runtime.
 -   How the OS can invoke ONIE services, like reinstall, uninstall rescue, update and embed.
 
-> **note**
+> **Note**
 >
 > The ONIE binary must previously be installed on the machine. See the `INSTALL` file for details.
 
@@ -36,7 +36,7 @@ mechanisms and usage models.
 For a quick lab demo, the IPv6 neighbor discovery method is described
 next.
 
-> **note**
+> **Note**
 >
 > The build host and network switch must be on the same network for this to work. For example, the switch's Ethernet management port and the build host should be on the same IP subnet. Directly attaching the build host to the network switch also works.
 
@@ -109,7 +109,7 @@ This command will reboot the machine and the ONIE install process will
 run again. You would do this, for example, when you want to change
 operating systems.
 
-> **warning**
+> **Warning**
 >
 > This is a destructive operation.
 
@@ -123,7 +123,7 @@ system, use the `uninstall` command:
 This command will reboot the machine and ONIE will erase the available
 NOR flash and mass storage devices.
 
-> **warning**
+> **Warning**
 >
 > This is a destructive operation.
 
