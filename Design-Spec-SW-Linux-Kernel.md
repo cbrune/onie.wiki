@@ -47,4 +47,4 @@ installation environment.
     - SDHC
     - SATA
 
-#### [[&lt;&lt; Previous: HW Requirements|Design-Spec-HW-Requirements]] | [[Next: SW Linux Kernel >>|Design-Spec-SW-Linux-Kernel]]
+#### [[&lt;&lt; Previous: HW Requirements|Design-Spec-HW-Requirements]] | [[Next: SW Image Discovery >>|Design-Spec-SW-Image-Discovery]]
