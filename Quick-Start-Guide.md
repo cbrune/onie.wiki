@@ -434,7 +434,8 @@ Next, the `iana` option:
 
 This along with the option space `vivso` defined above is a workaround
 to a known issue in ISC DHCP server. Without this workaround, the
-server will not send back an option 125 response [13].
+server will not send back an option 125 response.  See
+[VIVSO work around discussion thread](https://lists.isc.org/pipermail/dhcp-users/2012-July/015793.html).
 
 Next, the generic CPU architecture matching statement:
 
@@ -531,9 +532,10 @@ Also see if you server is handing out leases to the expected MAC addresses.
 
 ### Use TCPDUMP
 
-If possible use `tcpdump` to inspect the network traffic on the DHCP
-server [14]. If you can gain root access to the DHCP server, run the
-following `tcpdump` command to inspect the network traffic:
+If possible use [`tcpdump`](http://linux.die.net/man/8/tcpdump) to
+inspect the network traffic on the DHCP server [14]. If you can gain
+root access to the DHCP server, run the following `tcpdump` command to
+inspect the network traffic:
 
     dhcp-server:~ # tcpdump -v -e -i <intf> ether host <MAC address>
 
@@ -582,12 +584,6 @@ see what is happening:
 
 If all else fails, you can connect to the serial console of the target
 switch. ONIE uses a baud rate of 115200.
-
-[10] [dhcp-options(5)](http://linux.die.net/man/5/dhcp-options)
-
-[11] [RFC-3925 and VIVSO](http://tools.ietf.org/html/rfc3925)
-
-[12] [IANA Enterprise Number](http://www.iana.org/assignments/enterprise-numbers/enterprise-numbers)
 
 [13] [VIVSO work around discussion thread](https://lists.isc.org/pipermail/dhcp-users/2012-July/015793.html)
 
