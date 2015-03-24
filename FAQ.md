@@ -5,6 +5,19 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+  * [What is ONIE?](#what-is-onie)
+  * [How often is ONIE released?](#how-often-is-onie-released)
+  * [I have a switch from vendor XYZ that does not have ONIE installed. Can I install ONIE on it myself?](#i-have-a-switch-from-vendor-xyz-that-does-not-have-onie-installed-can-i-install-onie-on-it-myself)
+  * [Why is the default console baud rate 115200?](#why-is-the-default-console-baud-rate-115200)
+  * [Why is the Ethernet management port IPv4 address set to 192.168.3.10?](#why-is-the-ethernet-management-port-ipv4-address-set-to-192168310)
+  * [Is there a virtual machine implementation?](#is-there-a-virtual-machine-implementation)
+  * [Is there an ONIE state transition diagram?](#is-there-an-onie-state-transition-diagram)
+  * [Can I set up a local cache of downloaded packages ONIE needs?](#can-i-set-up-a-local-cache-of-downloaded-packages-onie-needs)
+  * [Can I copy an ONIE source tree work space to another location?](#can-i-copy-an-onie-source-tree-work-space-to-another-location)
+  * [Are there any interesting Makefile targets lurking around?](#are-there-any-interesting-makefile-targets-lurking-around)
+
 ## What is ONIE?
 
 ONIE is a small operating system, pre-installed as firmware on bare
