@@ -4,6 +4,8 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Software Release Cycle
+
 - ONIE will be released (approximately) every 3 months.
 - Under normal conditions, the release date will be a Wednesday around
     mid-month.
