@@ -42,8 +42,8 @@ Using a locally attached HTTP server, verify the following:
 1.  The machine installs the demo NOS.
 1.  The machine reboots into the demo NOS.
 
-See quick\_start\_guide for more on how to configure a HTTP server and
-set up the directly attached network.
+See the [[quick start guide|Quick-Start-Guide]] for more on how to
+configure a HTTP server and set up the directly attached network.
 
 ### Locally Attached File System Install (USB Memory Stick)
 
@@ -58,7 +58,7 @@ Follow these steps:
 
 1.  Power off the switch.
 1.  Copy the demo NOS installer to the root directory of a USB memory
-    stick. Use the file names described in default\_file\_name.
+    stick. Use the file names described in the [[image discovery section|Design-Spec-SW-Image-Discovery#default-file-name-search-order]].
 1.  Insert the USB memory stick into the switch's USB port.
 1.  Turn on the switch power.
 
