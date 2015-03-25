@@ -62,7 +62,7 @@ hardware and operating system alternatives.
 
 > **Note**
 >
-> For the complete design, see the full\_design\_spec.
+> For the complete design, see the [[full design spec|Design-Spec]].
 
 ONIE is the combination of a boot loader and a small operating system
 for bare metal network switches that provides an environment for
