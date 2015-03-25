@@ -4,6 +4,15 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [x86 Boot Loader (GRUB2)](#x86-boot-loader-grub2)
+* [Disk Partition Layout](#disk-partition-layout)
+  * [Disk Partition Type](#disk-partition-type)
+  * [Initial ONIE Install (embed)](#initial-onie-install-embed)
+  * [After a NOS Installer Runs](#after-a-nos-installer-runs)
+  * [Chainloading and Selecting ONIE Mode](#chainloading-and-selecting-onie-mode)
+
 ## x86 Boot Loader (GRUB2)
 
 On x86, ONIE uses [GRUB2](http://www.gnu.org/software/grub/) as the
