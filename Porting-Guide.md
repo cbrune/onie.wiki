@@ -65,3 +65,4 @@ entries should be checked and verified:
 - Verify the `onie-self-update <ONIE updater URL>` command works from
     rescue mode.
 
+[[&lt;&lt; Previous: Contributing|Contributing]] | [[Next: Testing Guide >>|Testing-Guide]]
