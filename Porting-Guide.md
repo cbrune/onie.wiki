@@ -7,8 +7,9 @@
 ## Porting Guide
 
 This section describes requirements and general guidelines to follow
-when porting ONIE to a new platform. Also, the testing\_guide should
-be used to validate the ONIE implementation.
+when porting ONIE to a new platform. Also consult the
+[[testing guide|Testing-Guide]] in order to validate the ONIE
+implementation.
 
 ## Porting U-Boot
 
