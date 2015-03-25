@@ -246,4 +246,4 @@ reboot the system into ONIE rescue mode:
     /mnt/onie-boot/onie/tools/bin/onie-boot-mode -q -o rescue
 ```
 
-[[&lt;&lt; Previous: x86 HW Requirements|Design-Spec-x86-HW-Requirements]] | [[Next: x86 HW Requirements >>|Design-Spec-x86-HW-Requirements]]
+[[&lt;&lt; Previous: x86 HW Requirements|Design-Spec-x86-HW-Requirements]] | [[Next: x86 Linux Kernel >>|Design-Spec-x86-Linux-Kernel]]
