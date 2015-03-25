@@ -62,7 +62,7 @@ own local mirror for these packages by setting up
 `onie/build-config/local.make.example`, and the `ONIE_MIRROR` and
 `CROSSTOOL_ONIE_MIRROR` variables for examples.
 
-Also see the FAQ entry cache\_packages.
+Also see the FAQ entry about [[caching downloaded packages|FAQ#can-i-set-up-a-local-cache-of-downloaded-packages-onie-needs]]
 
 ### Cross-Compiling ONIE
 
