@@ -18,6 +18,7 @@
 * [[Specification/x86 HW Requirements|Design-Spec-x86-HW-Requirements]]
 * [[Specification/x86 Boot Loader|Design-Spec-x86-Boot-Loader]]
 * [[Specification/x86 Linux Kernel|Design-Spec-x86-Linux-Kernel]]
+* [[Specification/x86 NOS Interface|Design-Spec-x86-NOS-Interface]]
 * [[Developers/Building|Building-ONIE]]
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]

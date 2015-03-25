@@ -76,4 +76,4 @@ On the x86 architecture the `onie-sysinfo` command uses the
 `onie-syseeprom` command to generate parts of its output. See the
 cmd\_onie\_sysinfo section for more about the `onie-sysinfo` command.
 
-[[&lt;&lt; Previous: x86 Boot Loader|Design-Spec-x86-Boot-Loader]] | [[Next: x86 Boot Loader >>|Design-Spec-x86-Boot-Loader]]
+[[&lt;&lt; Previous: x86 Boot Loader|Design-Spec-x86-Boot-Loader]] | [[Next: x86 Boot Loader >>|Design-Spec-x86-NOS-Interface]]
