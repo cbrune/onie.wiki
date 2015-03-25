@@ -246,4 +246,4 @@ NOS to *chainload* the diag OS with low friction.
 The `grub.cfg` for the diag partition must contain all the GRUB menu
 entries the diag OS needs, plus one entry to chainload ONIE.
 
-[[&lt;&lt; Previous: x86 Linux Kernel|Design-Spec-x86-Linux-Kernel]] | [[Next: x86 Linux Kernel >>|Design-Spec-x86-Linux-Kernel]]
+[[&lt;&lt; Previous: x86 Linux Kernel|Design-Spec-x86-Linux-Kernel]] | [[Next: x86 Linux Kernel >>|Design-Spec-x86-Install-and-Recovery]]
