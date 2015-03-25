@@ -3,6 +3,14 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [Hardware Requirements](#hardware-requirements)
+* [System BIOS and the SMBIOS/DMI standard](#system-bios-and-the-smbiosdmi-standard)
+  * [Required SMBIOS/DMI BIOS Information (DMI type 0) Fields](#required-smbiosdmi-bios-information-dmi-type-0-fields)
+  * [Required SMBIOS/DMI System Information (DMI type 1) Fields](#required-smbiosdmi-system-information-dmi-type-1-fields)
+  * [Required SMBIOS/DMI Chassis Information (DMI type 3) Fields](#required-smbiosdmi-chassis-information-dmi-type-3-fields)
+
 ## Hardware Requirements
 
 For general switch hardware requirements see the
@@ -89,4 +97,4 @@ recommends that all of these fields be filled in correctly.
 | Thermal State | Optional |
 | Height | Optional - should be in rack units |
 
-[[&lt;&lt; Previous: PowerPC NOS Interface|Design-Spec-PowerPC-NOS-Interface]] | [[Next: PowerPC NOS Interface >>|Design-Spec-PowerPC-NOS-Interface]]
+[[&lt;&lt; Previous: PowerPC NOS Interface|Design-Spec-PowerPC-NOS-Interface]] | [[Next: x86 Boot Loader >>|Design-Spec-x86-Boot-Loader]]

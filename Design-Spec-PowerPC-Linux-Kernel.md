@@ -217,4 +217,4 @@ write to a reset register within a board CPLD. Some systems may not
 need this as they can simply use the `HRESET_REQ` signal provided by
 the P2020.
 
-[[&lt;&lt; Previous: PowerPC Bootloader|Design-Spec-PowerPC-Bootloader]] | [[Next: PowerPC NOS Interface >>|Design-Spec-PowerPC-NOS-Interface]]
+[[&lt;&lt; Previous: PowerPC Boot Loader|Design-Spec-PowerPC-Boot-Loader]] | [[Next: PowerPC NOS Interface >>|Design-Spec-PowerPC-NOS-Interface]]

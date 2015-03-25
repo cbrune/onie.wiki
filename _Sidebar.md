@@ -12,7 +12,7 @@
 * [[Specification/Updating ONIE|Design-Spec-SW-Updating-ONIE]]
 * [[Specification/Hardware Diagnostics|Design-Spec-HW-Diagnostics]]
 * [[Specification/PowerPC HW Requirements|Design-Spec-PowerPC-HW-Requirements]]
-* [[Specification/PowerPC Bootloader|Design-Spec-PowerPC-Bootloader]]
+* [[Specification/PowerPC Boot Loader|Design-Spec-PowerPC-Boot-Loader]]
 * [[Specification/PowerPC Linux Kernel|Design-Spec-PowerPC-Linux-Kernel]]
 * [[Specification/PowerPC NOS Interface|Design-Spec-PowerPC-NOS-Interface]]
 * [[Specification/x86 HW Requirements|Design-Spec-x86-HW-Requirements]]
