@@ -12,15 +12,17 @@ to date information.
 
 ## Documentation
 
-* <a href="docs/index.html">Documentation Home Page</a></li>
-* <a href="docs/user-guide/index.html">Quick Start User's Guide</a></li>
+* [[Project Overview|Overview]]
+* [[Quick Start User's Guide|Quick-Start-Guide]]
 
 When you are ready to dive deeper read these pages:
 
-* <a href="docs/design-spec/index.html">Design Overview</a></li>
-* <a href="docs/developers/index.html">For Developers</a></li>
-* <a href="docs/developers/porting.html">Porting Guide</a></li>
-* <a href="docs/developers/testing.html">Testing Guide</a></li>
+* [[Design Specification Overview|Design-Spec-Overview]]
+* For Developers:
+  * [[Building|Building-ONIE]]
+  * [[Contributing|Contributing]]
+  * [[Porting Guide|Porting-Guide]]
+  * [[Testing Guide|Testing-Guide]]
 
 ## Mailing List
 
@@ -30,13 +32,10 @@ announcements.
 Send questions, bugs, comments and ideas to <a
 href="mailto:opencompute-onie@lists.opencompute.org">opencompute-onie@lists.opencompute.org</a>.
 
-Join the mailing list: <a
-href="http://lists.opencompute.org/mailman/listinfo/opencompute-onie">http://lists.opencompute.org/mailman/listinfo/opencompute-onie</a>.
+Join the mailing list: http://lists.opencompute.org/mailman/listinfo/opencompute-onie
 
-Browse the archives <a
-href="http://lists.opencompute.org/pipermail/opencompute-onie">http://lists.opencompute.org/pipermail/opencompute-onie</a>.
+Browse the archives: http://lists.opencompute.org/pipermail/opencompute-onie
 
 ## Download the Code
     
-The ONIE git repository is hosted on GitHub: <a
-href="https://github.com/opencomputeproject/onie">https://github.com/opencomputeproject/onie</a>.
+The ONIE git repository is hosted on GitHub: https://github.com/opencomputeproject/onie
