@@ -4,6 +4,21 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Table of Contents
+
+* [x86 Interface Details](#x86-interface-details)
+* [x86 NOS Interface](#x86-nos-interface)
+  * [x86 NOS Installer](#x86-nos-installer)
+  * [x86 Reinstalling or Installing a Different NOS](#x86-reinstalling-or-installing-a-different-nos)
+  * [x86 NOS Uninstall](#x86-nos-uninstall)
+  * [x86 Rescue and Recovery](#x86-rescue-and-recovery)
+  * [x86 Updating and Embedding ONIE](#x86-updating-and-embedding-onie)
+* [x86 Hardware Diagnostics Interface [Optional]](#x86-hardware-diagnostics-interface-optional)
+  * [Disk Partitioning](#disk-partitioning)
+    * [GPT Partition Table](#gpt-partition-table)
+    * [MSDOS Partition Table](#msdos-partition-table)
+  * [GRUB Considerations](#grub-considerations)
+
 ## x86 Interface Details
 
 This section describes the x86-specific methods used to implement the
