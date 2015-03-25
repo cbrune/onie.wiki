@@ -3,7 +3,7 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
-## Table of Contents
+## PowerPC CPU Architecture Design
 
 * [[HW Requirements|Design-Spec-x86-HW-Requirements]]
 * [[Boot Loader|Design-Spec-x86-Boot-Loader]]
