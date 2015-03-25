@@ -25,7 +25,7 @@
     * [[NOS Interface|Design-Spec-x86-NOS-Interface]]
     * [[Install|Design-Spec-x86-Install-and-Recovery]]
     * [[Virtual Machine|Design-Spec-x86-Virtual-Machine]]
-* Developers
+* [[For Developers|Developers]]
   * [[Building|Building-ONIE]]
   * [[Debugging|Debugging]]
   * [[Contributing|Contributing]]
