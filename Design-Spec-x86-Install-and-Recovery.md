@@ -100,4 +100,4 @@ When the system boots you will see the following menu:
 > `onie/build-config/recovery/syslinux.cfg` file. See the note above
 > about using the `install_url` kernel argument.
 
-[[&lt;&lt; Previous: x86 NOS Interface|Design-Spec-x86-NOS-Interface]] | [[Next: x86 NOS Interface >>|Design-Spec-x86-NOS-Interface]]
+[[&lt;&lt; Previous: x86 NOS Interface|Design-Spec-x86-NOS-Interface]] | [[Next: x86 Virtual Machine >>|Design-Spec-x86-Virtual-Machine]]

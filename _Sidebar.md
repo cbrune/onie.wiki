@@ -23,6 +23,7 @@
   * [[Linux Kernel|Design-Spec-x86-Linux-Kernel]]
   * [[NOS Interface|Design-Spec-x86-NOS-Interface]]
   * [[Install|Design-Spec-x86-Install-and-Recovery]]
+  * [[Virtual Machine|Design-Spec-x86-Virtual-Machine]]
 * Developers
   * [[Building|Building-ONIE]]
   * [[Debugging|Debugging]]
