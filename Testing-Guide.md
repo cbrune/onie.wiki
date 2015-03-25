@@ -173,3 +173,5 @@ The Makefile in `build-config/Makefile` contains a `test` target that
 runs `bin/test-onie.py` with various parameters.
 
 See `test/tests/test_u_boot.py` for an example of writing a test.
+
+[[&lt;&lt; Previous: Porting Guide >>|Porting-Guide]]

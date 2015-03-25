@@ -395,3 +395,5 @@ That creates the patch file
 0001-fsl\_p2020rdbpca-Change-board-name-to-ONIE-P2020RDB-PCA.patch
 
 Now send that patch file to the ONIE mailing list for review.
+
+[[&lt;&lt; Previous: Debugging|Debugging]] | [[Next: Porting Guide >>|Porting-Guide]]

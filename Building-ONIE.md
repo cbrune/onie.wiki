@@ -268,3 +268,5 @@ verbatim during the build process.
 | etc/rc3.d/S50discover.sh   | Starts the ONIE discovery service.                                          |
 | install                    | The installer file.                                                         |
 | scripts                    | General helper scripts, sourced by other scripts.                           |
+
+[[Next: Debugging >>|Debugging]]
