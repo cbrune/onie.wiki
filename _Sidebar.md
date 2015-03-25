@@ -15,6 +15,7 @@
 * [[Specification/PowerPC Bootloader|Design-Spec-PowerPC-Bootloader]]
 * [[Specification/PowerPC Linux Kernel|Design-Spec-PowerPC-Linux-Kernel]]
 * [[Specification/PowerPC NOS Interface|Design-Spec-PowerPC-NOS-Interface]]
+* [[Specification/x86 HW Requirements|Design-Spec-x86-HW-Requirements]]
 * [[Developers/Building|Building-ONIE]]
 * [[Developers/Debugging|Debugging]]
 * [[Developers/Contributing|Contributing]]

@@ -169,4 +169,4 @@ diagnostic image.
 To invoke the diagnostic image the user would type `run boot_diag`
 from the U-Boot loader prompt.
 
-[[&lt;&lt; Previous: PowerPC Linux Kernel|Design-Spec-PowerPC-Linux-Kernel]] | [[Next: PowerPC Linux Kernel >>|Design-Spec-PowerPC-Linux-Kernel]]
+[[&lt;&lt; Previous: PowerPC Linux Kernel|Design-Spec-PowerPC-Linux-Kernel]] | [[Next: x86 HW Requirements >>|Design-Spec-x86-HW-Requirements]]
