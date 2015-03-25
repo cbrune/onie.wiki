@@ -124,7 +124,7 @@ After issuing this command you should verify the following happens:
 ### ONIE Update
 
 This test is very similar to the
-[[locally attached network test|#locally-attached-network-install]],
+[locally attached network test](#locally-attached-network-install),
 except in this case ONIE is trying to locate and run an ONIE updater
 instead of a NOS installer.
 
