@@ -76,7 +76,8 @@ the contents of the `/proc/partitions` file.
 ## ONIE / NOS Interface Commands
 
 These tests exercise the interfaces between the NOS and ONIE. See
-nos\_interface for more on these interfaces.
+[[NOS interfaces|Design-Spec-SW-NOS-Interface]] for more on these
+interfaces.
 
 Use the previously described demo NOS commands to exercise the
 ONIE-NOS interface.
@@ -84,7 +85,9 @@ ONIE-NOS interface.
 ### Install / Re-Provision
 
 From the demo NOS prompt, verify the `install` command works
-correctly. See demo\_nos\_reinstall for more about this command.
+correctly. See the demo NOS
+[[install command|Demo-OS#re-installing-or-installing-a-different-os]]
+for more about this command.
 
 After issuing this command, you should verify the following happens:
 
@@ -94,7 +97,8 @@ After issuing this command, you should verify the following happens:
 ### Rescue Mode
 
 From the demo NOS prompt, verify the `rescue` command works
-correctly. See demo\_nos\_rescue for more about this command.
+correctly. See the demo NOS [[rescue command|Demo-OS#rescue-boot]] for
+more about this command.
 
 After issuing this command, you should verify the following happens:
 
@@ -104,7 +108,8 @@ After issuing this command, you should verify the following happens:
 ### Uninstall
 
 From the demo NOS prompt, verify the `uninstall` command works
-correctly. See demo\_nos\_uninstall for more about this command.
+correctly. See the demo NOS [[uninstall command|Demo-OS#uninstalling-to-wipe-the-machine-clean]]
+for more about this command.
 
 After issuing this command you should verify the following happens:
 
@@ -118,15 +123,17 @@ After issuing this command you should verify the following happens:
 
 ### ONIE Update
 
-This test is very similar to the locally\_attached\_network\_test,
+This test is very similar to the
+[[locally attached network test|#locally-attached-network-install]],
 except in this case ONIE is trying to locate and run an ONIE updater
 instead of a NOS installer.
 
 For more on updating ONIE and the default ONIE updater file names, see
-updating\_onie.
+[[updating ONIE|Design-Spec-SW-Updating-ONIE]].
 
 From the demo NOS prompt, verify the `update` command works
-correctly. See demo\_nos\_update for more about this command.
+correctly. See the demo NOS [[update command|Demo-OS#updating-onie]]
+for more about this command.
 
 After issuing this command you should verify the following happens:
 
