@@ -65,12 +65,12 @@ In order for the tool to work, however, each platform must define how to access 
     SYS_EEPROM_I2C_DEVICE : i2c-bus
     SYS_EEPROM_I2C_ADDR   : address on the bus
 
-See [this commit](6f12379e07ff64c55dc4db6c41f605a52017e030) that adds
-onie-syseeprom support to various platforms.
+For details of the Busybox implementation, see the
+[Busybox `onie-syseeprom` commit](https://github.com/opencomputeproject/onie/commit/fc76004dca594a5f4f12a7905474f77c67e5effb).
 
-For details, see the [Busybox `onie-syseeprom` commit](fc76004dca594a5f4f12a7905474f77c67e5effb).
-
-https://github.com/opencomputeproject/onie/commit/fc76004dca594a5f4f12a7905474f77c67e5effb
+To see an example of platforms using the Busybox implementation, see
+[this commit](https://github.com/opencomputeproject/onie/commit/6f12379e07ff64c55dc4db6c41f605a52017e030)
+that adds onie-syseeprom support to various platforms.
 
 On the x86 architecture the `onie-sysinfo` command uses the
 `onie-syseeprom` command to generate parts of its output. See the
