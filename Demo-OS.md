@@ -17,7 +17,7 @@
   * [Updating ONIE](#updating-onie)
 * [Demo Source Code Layout](#demo-source-code-layout)
 
-## Demonstration Operating System
+## demo os installer and os runtime
 
 The demo OS installer and runtime illustrate a number of ONIE
 concepts, useful for OS vendors creating their own ONIE-compatible

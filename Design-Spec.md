@@ -3,7 +3,7 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
-## ONIE Design Specification
+## Design Specification
 
 * [[Overview|Design-Spec-Overview]]
 * [[Hardware Requirements|Design-Spec-HW-Requirements]]

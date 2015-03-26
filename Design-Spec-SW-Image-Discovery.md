@@ -212,7 +212,7 @@ The following options are set during the request:
 | 125 | Vendor-Identifying Vendor-Specific Information | vivso | [RFC 3925](http://www.ietf.org/rfc/rfc3925.txt) |
 | 55  | Parameter Request List | dhcp-parameter-request-list | [RFC 2132](http://www.ietf.org/rfc/rfc2132.txt) |
 
-#### Vendor Class Identifier -- Option 60
+#### Vendor Class Identifier Option 60
 
 The vendor class identifier option is the concatenation of two
 strings, separated by the colon `:` character:

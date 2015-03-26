@@ -3,6 +3,8 @@
    SPDX-License-Identifier:     GPL-2.0
 -->
 
+## Demo Diagnostic OS Installer
+
 The ONIE distribution also comes with a demonstration *diagnostic*
 installer. This is an installer that illustrates how to write an
 installer for a diagnostic image as discussed in hw\_diag.

@@ -11,7 +11,7 @@
   * [Required SMBIOS/DMI System Information (DMI type 1) Fields](#required-smbiosdmi-system-information-dmi-type-1-fields)
   * [Required SMBIOS/DMI Chassis Information (DMI type 3) Fields](#required-smbiosdmi-chassis-information-dmi-type-3-fields)
 
-## Hardware Requirements
+## x86 Hardware Requirements
 
 For general switch hardware requirements see the
 switch\_hw\_requirements section.
