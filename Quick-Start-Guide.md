@@ -145,12 +145,13 @@ one-off install.
 
 In this scenario, without any additional configuration, ONIE will
 discover the IP address (either IPv6 or IPv4) of the link local Web
-server. See the discover\_neighbors section for more on how ONIE
-discovers its link local neighbors.
+server. See the
+[[IPv6 neighbor discovery section|Design-Spec-SW-Image-Discovery#http-ipv6-neighbors]]
+for more on how ONIE discovers its link local neighbors.
 
 After neighbor discovery, ONIE makes HTTP requests for a series of
-default installer image file names as described in
-default\_file\_name.
+default installer image file names as described in the
+[[image discovery section|Design-Spec-SW-Image-Discovery#default-file-name-search-order]].
 
 Next, ONIE applies the default file name conventions, then it makes
 the following HTTP requests looking for an installer image:
@@ -189,7 +190,8 @@ same unmanaged switch. This is depicted in the following diagram.
 [[images/l2-connect.png]]
 > Switch and Web Server on Same L2 Network
 
-This scenario proceeds just like the directly\_connected described
+This scenario proceeds just like the
+[Directly Connected Scenario](#directly-connected-scenario) described
 previously. ONIE discovers the IP address of the Web server and tries
 to download a series of default file names from the server.
 
@@ -213,7 +215,7 @@ Below is a sample from a `dhcpd.conf` file for an
 [ISC DHCP Server](http://www.isc.org/downloads/dhcp/).  See also
 [ISC DHCP Server Options](http://www.ipamworldwide.com/dhcp-options/isc-dhcpv4-options.html). For
 more information on how ONIE uses DHCP options, see the
-onie\_dhcp\_requests section:
+[[DHCP requests and responses section|Design-Spec-SW-Image-Discovery#dhcp-requests-and-responses]].
 
     subnet 203.0.113.0 netmask 255.255.255.0 {
       range 203.0.113.20 203.0.113.200;
@@ -238,10 +240,11 @@ With this technique you can:
 
 ## Basic DHCP Scenario 2 (Domain Name Server)
 
-This scenario is just like basic\_dhcp\_1 with the addition of a
-domain name server (DNS). By introducing a domain name server you can
-use logical names for the Web server, without using hard-coded IP
-addresses.
+This scenario is just like
+[Basic DHCP Scenario 1](#basic-dhcp-scenario-1-specify-installer-image-url)
+with the addition of a domain name server (DNS). By introducing a
+domain name server you can use logical names for the Web server,
+without using hard-coded IP addresses.
 
 To add support for DNS, specify the `domain-name-servers` DHCP option
 in the `dhcpd.conf` file:
@@ -257,10 +260,12 @@ resolve the IP address for the hostname `image-server`.
 
 ## Layer 3 Network Scenario
 
-This scenario picks up where the basic\_dhcp\_2 left off and adds
-router information to the DHCP configuration. In this scenario the
-target switch traverses a layer 3 network via a gateway to reach the
-Web server. The network topology is shown in the following diagram.
+This scenario picks up where the
+[Basic DHCP Scenario 2](#basic-dhcp-scenario-2-domain-name-server) off
+and adds router information to the DHCP configuration. In this
+scenario the target switch traverses a layer 3 network via a gateway
+to reach the Web server. The network topology is shown in the
+following diagram.
 
 [[images/l3-connect.png]]
 > Switch and Web Server on Different L3 Networks with DHCP Server
@@ -304,9 +309,10 @@ replies with the installer image.
 ## Advanced DHCP (Match Vendor Class Identifier)
 
 When ONIE makes a DHCP request, it sets the DHCP vendor class (option
-60) to a particular string. See onie\_dhcp\_vendor\_class for more on
-how the DHCP vendor class is set. Using our example PowerPC machine,
-the string would be:
+60) to a particular string. See
+[[Vendor Class Identifier -- Option 60|Design-Spec-SW-Image-Discovery#vendor-class-identifier----option-60]]
+for more on how the DHCP vendor class is set. Using our example
+PowerPC machine, the string would be:
 
     onie_vendor:powerpc-VENDOR_MACHINE-r0
 
@@ -368,7 +374,8 @@ The VIVSO method is a more precise method of identifying the target
 switch, however, this method also requires a bit more configuration on
 the DHCP server.
 
-For more information on how ONIE uses VIVSO, see dhcp\_vivso. Read
+For more information on how ONIE uses VIVSO, see
+[[Vendor-Identifying Vendor-Specific Information (VIVSO)|(Design-Spec-SW-Image-Discovery#vendor-identifying-vendor-specific-information-vivso]]. Read
 that now if you are interested in using VIVSO. (I mean it, go now; we
 will wait for you to get back.)
 
@@ -515,7 +522,7 @@ which ONIE uses to update itself.
 Everything we have discussed about installer image URLs applies to
 ONIE updater URLs when ONIE runs in self-update mode.
 
-See updating\_onie for more about ONIE self-update mode.
+See [[Updating ONIE|Design-Spec-SW-Updating-ONIE]] for more about ONIE self-update mode.
 
 ## HTTP Headers and Scripting
 
@@ -533,7 +540,9 @@ are set:
     ONIE-SECURITY-KEY:
     ONIE-OPERATION:
 
-See http\_headers for more about these HTTP headers.
+See
+[[HTTP Requests and HTTP Headers|Design-Spec-SW-Image-Discovery#http-requests-and-http-headers]]
+for more about these HTTP headers.
 
 For exmaple, the image URL handed out by the DHPC server could be a
 CGI script on the HTTP server. The CGI script could use the headers,
@@ -548,17 +557,20 @@ few suggestions.
 ### Verify Web Server Configuration
 
 Are you able to download the image from the Web server using a Web
-browser? See test\_http\_server.
+browser? See
+[Testing the NOS Installer Download from the HTTP Server](#testing-the-nos-installer-download-from-the-http-server).
 
 ### Try Direct Connection
 
 Try connecting the Web server directly to the target switch as
-described in directly\_connected.
+described in
+[Directly Connected Scenario](#directly-connected-scenario).
 
 ### Inspect DHCP Server Logs
 
 Try adding some logging to your DHCP server configuration as described
-in dhcp\_debug.
+in
+[Advanced DHCP (Match Vendor Class Identifier)](#advanced-dhcp-match-vendor-class-identifier).
 
 Also see if you server is handing out leases to the expected MAC addresses.
 
