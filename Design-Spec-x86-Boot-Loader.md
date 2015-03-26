@@ -36,7 +36,7 @@ down the guidelines by which ONIE and the NOS must abide.
 
 All of the steps described in this section are exercised by the Demo
 OS Installer and Demo OS Runtime that ships with ONIE. See the
-[[demo os installer and os runtime|Demo-OS#demo-os-installer-and-os-runtime]] section for more about the Demo OS.
+[[Demonstration Operating System|Demo-OS#demonstration-operating-system]] section for more about the Demo OS.
 
 ### Disk Partition Type
 
@@ -231,7 +231,7 @@ something like this after a reboot:
 
 Installing GRUB and creating an initial `grub.cfg` file that
 chainloads ONIE is demonstrated by the Demo OS installer. See the
-[[demo os installer and os runtime|Demo-OS#demo-os-installer-and-os-runtime]] section for more about the Demo OS.
+[[Demonstration Operating System|Demo-OS#demonstration-operating-system]] section for more about the Demo OS.
 
 Here is an example of what the ONIE chainload GRUB menu entry looks
 like:

@@ -29,7 +29,7 @@ To get started, read the [[Overview|Design-Spec-Overview#overview]] section.
 ## How often is ONIE released?
 
 ONIE is released every 3 months. For more details, read the
-[[source code Release Cycle|Release-Cycle#source-code-release-cycle]] section.
+[[Source Code Release Cycle|Release-Cycle#source-code-release-cycle]] section.
 
 ## I have a switch from vendor XYZ that does not have ONIE installed. Can I install ONIE on it myself?
 

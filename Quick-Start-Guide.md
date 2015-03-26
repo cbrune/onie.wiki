@@ -30,7 +30,7 @@
   * [Log In to the Target Switch](#log-in-to-the-target-switch)
   * [Connect to the Serial Console](#connect-to-the-serial-console)
 
-## Quick Start Guide ONIE By Example
+## Quick Start Guide -- ONIE By Example
 
 ONIE supports a number of methods for locating a Network Operating
 System (NOS) installer image. The methods range from **really easy**

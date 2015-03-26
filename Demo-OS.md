@@ -17,7 +17,7 @@
   * [Updating ONIE](#updating-onie)
 * [Demo Source Code Layout](#demo-source-code-layout)
 
-## demo os installer and os runtime
+## Demonstration Operating System
 
 The demo OS installer and runtime illustrate a number of ONIE
 concepts, useful for OS vendors creating their own ONIE-compatible
@@ -46,8 +46,9 @@ When compilation finishes, the demo installer is located in
 ## Using the Installer with ONIE
 
 The installer needs to be located where the ONIE discovery mechanisms
-can find it. See [[Quick Start Guide ONIE By Example|Quick-Start-Guide#quick-start-guide-onie-by-example]] for more on the discovery
-mechanisms and usage models.
+can find it. See the
+[[Quick Start Guide|Quick-Start-Guide#quick-start-guide----onie-by-example]]
+for more on the discovery mechanisms and usage models.
 
 For a quick lab demo, the IPv6 neighbor discovery method is described
 next.

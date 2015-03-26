@@ -110,7 +110,7 @@ The walk through for installing GRUB and setting up the GRUB
 configuration is described in the [[x86 Boot Loader (GRUB2)|Design-Spec-x86-Boot-Loader#x86-boot-loader-grub2]] section.
 
 Also the provided demo OS installer exercises all of the steps
-described in this section. See the [[demo os installer and os runtime|Demo-OS#demo-os-installer-and-os-runtime]] section for more about the
+described in this section. See the [[Demonstration Operating System|Demo-OS#demonstration-operating-system]] section for more about the
 Demo OS.
 
 In subsequent sections, the following assumptions about the NOS are
