@@ -26,7 +26,7 @@ The specifics of how to do this are covered in the architecture
 specific sections of this document.
 
 Also to assist in creating a diag image the ONIE distribution provides
-a demonstration diagnostic image installer. See the demo\_diag\_os
+a demonstration diagnostic image installer. See the [[Demo Diagnostic OS Installer|Demo-Diag#demo-diagnostic-os-installer]]
 section for more information.
 
 [[&lt;&lt; Previous: Updating ONIE|Design-Spec-SW-Updating-ONIE]] | [[Next: PowerPC HW Requirements >>|Design-Spec-PowerPC-HW-Requirements]]

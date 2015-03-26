@@ -114,7 +114,7 @@ On the other hand, information that is unique for every device, like
 serial number or MAC address, should reside in non-volatile storage,
 such as an EEPROM or NOR flash.
 
-See non\_volatile\_board\_info for more information.
+See [[Board EEPROM Information Format|Design-Spec-HW-Requirements#board-eeprom-information-format]] for more information.
 
 The following variables must be set by the U-Boot platform:
 

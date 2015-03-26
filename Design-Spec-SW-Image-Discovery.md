@@ -58,7 +58,7 @@ The allowable characters in the above strings are:
 1.  ARCH - cannot contain `_` (underscore) or `-` (hyphen) characters
 
 At runtime, ONIE provides the `onie-sysinfo` command, which can be
-used to dump this information and more. See the cmd\_onie\_sysinfo
+used to dump this information and more. See the [[System Information|Design-Spec-SW-NOS-Interface#system-information]]
 section for more about the `onie-sysinfo` command.
 
 The platform name must remain consistent across all ONIE modes as
@@ -152,7 +152,7 @@ In this method, ONIE searches the partitions of locally attached
 storage devices looking for one of the ONIE default installer file
 names.
 
-See default\_file\_name for more information on the default file
+See [[Default File Name Search Order|Design-Spec-SW-Image-Discovery#default-file-name-search-order]] for more information on the default file
 names.
 
 This method is intended for the case where the NOS installer is
@@ -230,7 +230,7 @@ For example, using the example x86\_64 machine, the string would be:
 > hardware platform please contact your NOS vendor or your hardware
 > vendor.
 
-See the platform\_name table for more about the platform name.
+See the [[Platform Name and Identification|Design-Spec-SW-Image-Discovery#platform-name-and-identification]] table for more about the platform name.
 
 #### User Class -- Option 77
 
@@ -315,7 +315,7 @@ The following options can be used to form an exact URL.
 
 | Option | Name | Comments |
 |--------|------|----------|
-| 125 | VIVSO | The *installer URL* option (code = 1) specified in the ONIE VIVSO. Options yields an exact URL. See dhcp\_vivso above. |
+| 125 | VIVSO | The *installer URL* option (code = 1) specified in the ONIE VIVSO. Options yields an exact URL. See [[Vendor-Identifying Vendor-Specific Information (VIVSO)|Design-Spec-SW-Image-Discovery#vendor-identifying-vendor-specific-information-vivso]] above. |
 | 114 | Default URL | Intended for HTTP, but other URLs accepted. |
 | 150 + 67 | TFTP server IP and TFTP bootfile | Both options required for an exact URL. |
 | 66 + 67 | TFTP server name and TFTP bootfile | Both options required for an exact URL. Requires DNS. |
@@ -338,7 +338,7 @@ ONIE can find an installer using partial DHCP information. ONIE uses a
 default sequence of URL paths and default file names in conjunction
 with partial DHCP information to find an installer.
 
-See default\_file\_name for more information on the default file names
+See [[Default File Name Search Order|Design-Spec-SW-Image-Discovery#default-file-name-search-order]] for more information on the default file names
 and search order.
 
 The following DHCP option responses are used to locate an installer in
@@ -394,7 +394,7 @@ example MAC address, IP address and the example x86\_64 platform:
     onie-installer-<arch>
     onie-installer
 
-See default\_file\_name for more information on the default file names
+See [[Default File Name Search Order|Design-Spec-SW-Image-Discovery#default-file-name-search-order]] for more information on the default file names
 and search order.
 
 #### HTTP IPv6 Neighbors
@@ -429,7 +429,7 @@ This makes it very simple to walk up to a switch and directly connect
 a laptop to the Ethernet management port and install from a local HTTP
 server.
 
-See default\_file\_name for more information on the default file names
+See [[Default File Name Search Order|Design-Spec-SW-Image-Discovery#default-file-name-search-order]] for more information on the default file names
 and search order.
 
 ## Execution Environment

@@ -32,7 +32,7 @@ The resulting `stg` kernel patches are stored in the `$MACHINE/kernel`
 directory. Patches placed here will automatically be applied by the
 build system.
 
-See the creating\_stg\_patches section for information about how to
+See the [[Patching ONIE Using stgit|Contributing#patching-onie-using-stgit]] section for information about how to
 create `stg` patches.
 
 ## Board EEPROM Access -- onie-syseeprom
@@ -56,7 +56,7 @@ is used to access the board EEPROM. The syntax of the command follows:
           Set a TLV code to a value.
           If no value, TLV is deleted.
 
-See the non\_volatile\_board\_info section for more about the format
+See the [[Board EEPROM Information Format|Design-Spec-HW-Requirements#board-eeprom-information-format]] section for more about the format
 of the EEPROM data and available TLV fields.
 
 In order for the tool to work, however, each platform must define how to access its EEPROM. At a minimum, each platform must define the following in `machine/<VENDOR>/<MODEL>/busybox/confconfig`:
@@ -74,6 +74,6 @@ that adds onie-syseeprom support to various platforms.
 
 On the x86 architecture the `onie-sysinfo` command uses the
 `onie-syseeprom` command to generate parts of its output. See the
-cmd\_onie\_sysinfo section for more about the `onie-sysinfo` command.
+[[System Information|Design-Spec-SW-NOS-Interface#system-information]] section for more about the `onie-sysinfo` command.
 
 [[&lt;&lt; Previous: x86 Boot Loader|Design-Spec-x86-Boot-Loader]] | [[Next: x86 NOS Interface >>|Design-Spec-x86-NOS-Interface]]

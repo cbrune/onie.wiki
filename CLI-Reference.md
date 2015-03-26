@@ -34,7 +34,7 @@ architectures.
 If the ONIE installer discovery process is not currently running this
 command will enable the discovery process.
 
-See installer\_discovery for more about the installer discovery
+See [[Installer Discovery Methods|Design-Spec-SW-Image-Discovery#installer-discovery-methods]] for more about the installer discovery
 process.
 
 #### SEE ALSO
@@ -52,7 +52,7 @@ See [onie-discovery-stop](#onie-discovery-stop)
 If the ONIE installer discovery process is currently running this
 command will disable the discovery process.
 
-See installer\_discovery for more about the installer discovery
+See [[Installer Discovery Methods|Design-Spec-SW-Image-Discovery#installer-discovery-methods]] for more about the installer discovery
 process.
 
 #### SEE ALSO
@@ -78,7 +78,7 @@ installer. Supported URL types:
 If the ONIE installer discovery process is currently running this
 command will also disable the discovery process.
 
-See installer\_discovery for more about the installer discovery process.
+See [[Installer Discovery Methods|Design-Spec-SW-Image-Discovery#installer-discovery-methods]] for more about the installer discovery process.
 
 #### EXAMPLES
 

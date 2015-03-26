@@ -21,14 +21,14 @@ updater. Also a few details are different as described next.
 ## Starting ONIE in Self-Update Mode
 
 To initiate ONIE self-update mode, follow the steps described in the
-NOS interface nos\_intf\_update section. This launches ONIE in
+NOS interface [[Updating and Embedding ONIE|Design-Spec-SW-NOS-Interface#updating-and-embedding-onie]] section. This launches ONIE in
 self-update mode.
 
 ## Specifying the Updater URL
 --------------------------
 
 All of the methods for discovering an NOS installer from the
-installer\_discovery section also apply to discovering an ONIE updater
+[[Installer Discovery Methods|Design-Spec-SW-Image-Discovery#installer-discovery-methods]] section also apply to discovering an ONIE updater
 image, with a few exceptions.
 
 ONIE looks for the following default updater file names in order:
@@ -48,10 +48,10 @@ would be:
     onie-updater-x86_64
     onie-updater
 
-Another difference is when using DHCP dhcp\_vivso, you must set option
+Another difference is when using DHCP [[Vendor-Identifying Vendor-Specific Information (VIVSO)|Design-Spec-SW-Image-Discovery#vendor-identifying-vendor-specific-information-vivso]], you must set option
 2, `Updater URL`, to specify the updater URL.
 
-Also, as described in nos\_intf\_rescue, you can use the
+Also, as described in [[Rescue and Recovery|Design-Spec-SW-NOS-Interface#rescue-and-recovery]], you can use the
 `onie-self-update` command to specify an updater URL from rescue mode.
 
 [[&lt;&lt; Previous: NOS Interface|Design-Spec-SW-NOS-Interface]] | [[Next: HW Diagnostics >>|Design-Spec-HW-Diagnostics]]

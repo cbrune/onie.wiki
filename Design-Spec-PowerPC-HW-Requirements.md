@@ -7,7 +7,7 @@
 ## PowerPC Hardware Requirements
 
 For general switch hardware requirements see the
-switch\_hw\_requirements section.
+[[Switch Hardware Requirements|Design-Spec-HW-Requirements#switch-hardware-requirements]] section.
 
 The hardware requirements for the PowerPC CPU architecture are:
 

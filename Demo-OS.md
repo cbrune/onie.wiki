@@ -46,7 +46,7 @@ When compilation finishes, the demo installer is located in
 ## Using the Installer with ONIE
 
 The installer needs to be located where the ONIE discovery mechanisms
-can find it. See quick\_start\_guide for more on the discovery
+can find it. See [[Quick Start Guide ONIE By Example|Quick-Start-Guide#quick-start-guide-onie-by-example]] for more on the discovery
 mechanisms and usage models.
 
 For a quick lab demo, the IPv6 neighbor discovery method is described

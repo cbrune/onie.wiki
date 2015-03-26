@@ -61,7 +61,7 @@ example:
     };
 
 See how the `compatible` property is used in
-platform\_support\_c\_file below.
+[[Platform Support C File|Design-Spec-PowerPC-Linux-Kernel#platform-support-c-file]] below.
 
 ### NOR Flash Partitioning
 
@@ -119,7 +119,7 @@ size:
     };
 
 Compare this partitioning scheme to the picture in
-nor\_flash\_memory\_layout.
+[[NOR Flash Memory Layout|Design-Spec-PowerPC-Boot-Loader#nor-flash-memory-layout]].
 
 > **Warning**
 >

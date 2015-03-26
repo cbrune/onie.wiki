@@ -46,21 +46,21 @@ the NOS interface.
 
 The only requirement ONIE has for the NOS installer is that the NOS
 **must** update the `nos_bootcmd` U-Boot environment variable
-described in platform\_ind\_vars. This signals U-Boot to load the NOS
+described in [[Platform-Independent Environment Variables|Design-Spec-PowerPC-Boot-Loader#platform-independent-environment-variables]]. This signals U-Boot to load the NOS
 on subsequent boots, bypassing ONIE.
 
 What goes into the `nos_bootcmd` is entirely up to the NOS vendor, but
 generally it will contain commands to load and boot the NOS image from
 NOR flash or from an SD card.
 
-See the nos\_intf\_installer section for more about the NOS installer
+See the [[NOS Installer|Design-Spec-SW-NOS-Interface#nos-installer]] section for more about the NOS installer
 interface.
 
 ### PowerPC Reinstalling or Installing a Different NOS
 
 To invoke the install operation, the running NOS sets the
 `onie_boot_reason` U-Boot environment variable to the value `install`
-(see platform\_ind\_vars), and then reboots the system. When the
+(see [[Platform-Independent Environment Variables|Design-Spec-PowerPC-Boot-Loader#platform-independent-environment-variables]]), and then reboots the system. When the
 system starts up again, ONIE will see the `onie_boot_reason` and
 restart the discovery and installation phase.
 
@@ -72,7 +72,7 @@ restart the discovery and installation phase.
 >
 >     => run onie_bootcmd
 
-See the nos\_intf\_reinstaller section for more about the NOS
+See the [[Reinstalling or Installing a Different NOS|Design-Spec-SW-NOS-Interface#reinstalling-or-installing-a-different-nos]] section for more about the NOS
 reinstaller interface.
 
 ### PowerPC NOS Uninstall
@@ -84,7 +84,7 @@ to factory defaults"-like operation.
 
 To invoke the uninstall operation, the running NOS sets the
 `onie_boot_reason` U-Boot environment variable to the value
-`uninstall` (see platform\_ind\_vars), and then reboots the
+`uninstall` (see [[Platform-Independent Environment Variables|Design-Spec-PowerPC-Boot-Loader#platform-independent-environment-variables]]), and then reboots the
 system. When the system starts up again, ONIE will see the
 `onie_boot_reason` and start the uninstall process.
 
@@ -98,14 +98,14 @@ and installation phase.
 >
 >     => run onie_uninstall
 
-See the nos\_intf\_uninstall section for more about the NOS uninstall
+See the [[NOS Uninstall|Design-Spec-SW-NOS-Interface#nos-uninstall]] section for more about the NOS uninstall
 interface.
 
 ### PowerPC Rescue and Recovery
 
 To invoke the rescue operation, the running NOS sets the
 `onie_boot_reason` U-Boot environment variable to the value `rescue`
-(see platform\_ind\_vars), and then reboots the system. When the
+(see [[Platform-Independent Environment Variables|Design-Spec-PowerPC-Boot-Loader#platform-independent-environment-variables]]), and then reboots the system. When the
 system starts up again, ONIE will see the `onie_boot_reason` and enter
 rescue mode.
 
@@ -116,7 +116,7 @@ rescue mode.
 >
 >     => run onie_rescue
 
-See the nos\_intf\_rescue section for more about the NOS rescue
+See the [[Rescue and Recovery|Design-Spec-SW-NOS-Interface#rescue-and-recovery]] section for more about the NOS rescue
 interface.
 
 ### PowerPC Updating and Embedding ONIE
@@ -133,7 +133,7 @@ including:
 
 To invoke the ONIE update operation, the running NOS sets the
 `onie_boot_reason` U-Boot environment variable to the value `update`
-(see platform\_ind\_vars), and then reboots the system. When the
+(see [[Platform-Independent Environment Variables|Design-Spec-PowerPC-Boot-Loader#platform-independent-environment-variables]]), and then reboots the system. When the
 system starts up again, ONIE will see the `onie_boot_reason` and enter
 ONIE self-update mode.
 
@@ -144,17 +144,17 @@ ONIE self-update mode.
 >
 >     => run onie_update
 
-See the nos\_intf\_update section for more about the NOS update
+See the [[Updating and Embedding ONIE|Design-Spec-SW-NOS-Interface#updating-and-embedding-onie]] section for more about the NOS update
 interface.
 
 ## PowerPC Hardware Diagnostics Interface [Optional]
 
 This section describes a method for providing a hardware diagnostic
-for PowerPC platforms. See the hw\_diag section for more about
+for PowerPC platforms. See the [[Hardware Diagnostics [Optional]|Design-Spec-HW-Diagnostics#hardware-diagnostics-optional]] section for more about
 providing a hardware diagnostic.
 
 The preferred storage location for the hardware diagnostic image is in
-a NOR flash partition. See the nor\_flash\_partition section for more
+a NOR flash partition. See the [[NOR Flash Partitioning|Design-Spec-PowerPC-Linux-Kernel#nor-flash-partitioning]] section for more
 information on the NOR flash partitioning.
 
 The diag image is located in the NOR flash in a specific `diag`

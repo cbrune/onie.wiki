@@ -106,10 +106,10 @@ Installing GRUB and setting up the GRUB configuration are the most
 important steps to describe here.
 
 The walk through for installing GRUB and setting up the GRUB
-configuration is described in the x86\_boot\_loader section.
+configuration is described in the [[x86 Boot Loader (GRUB2)|Design-Spec-x86-Boot-Loader#x86-boot-loader-grub2]] section.
 
 Also the provided demo OS installer exercises all of the steps
-described in this section. See the demo\_os section for more about the
+described in this section. See the [[demo os installer and os runtime|Demo-OS#demo-os-installer-and-os-runtime]] section for more about the
 Demo OS.
 
 In subsequent sections, the following assumptions about the NOS are
@@ -133,7 +133,7 @@ To invoke the install operation, the NOS runs the following commands:
     NOS:/ # grub-reboot ONIE
     NOS:/ # /mnt/onie-boot/onie/tools/bin/onie-boot-mode -o install
 
-See the nos\_intf\_reinstaller section for more about the NOS
+See the [[Reinstalling or Installing a Different NOS|Design-Spec-SW-NOS-Interface#reinstalling-or-installing-a-different-nos]] section for more about the NOS
 reinstaller interface.
 
 ### x86 NOS Uninstall
@@ -147,7 +147,7 @@ commands:
 Following the uninstall process, the system returns to the discovery
 and installation phase.
 
-See the nos\_intf\_uninstall section for more about the NOS uninstall
+See the [[NOS Uninstall|Design-Spec-SW-NOS-Interface#nos-uninstall]] section for more about the NOS uninstall
 interface.
 
 ### x86 Rescue and Recovery
@@ -157,7 +157,7 @@ To invoke the rescue operation, the NOS runs the following commands:
     NOS:/ # grub-reboot ONIE
     NOS:/ # /mnt/onie-boot/onie/tools/bin/onie-boot-mode -o rescue
 
-See the nos\_intf\_rescue section for more about the NOS rescue
+See the [[Rescue and Recovery|Design-Spec-SW-NOS-Interface#rescue-and-recovery]] section for more about the NOS rescue
 interface.
 
 ### x86 Updating and Embedding ONIE
@@ -185,13 +185,13 @@ To invoke the embed operation, the NOS runs the following commands:
     NOS:/ # grub-reboot ONIE
     NOS:/ # /mnt/onie-boot/onie/tools/bin/onie-boot-mode -o embed
 
-See the nos\_intf\_update section for more about the NOS update
+See the [[Updating and Embedding ONIE|Design-Spec-SW-NOS-Interface#updating-and-embedding-onie]] section for more about the NOS update
 interface.
 
 ## x86 Hardware Diagnostics Interface [Optional]
 
 This section describes the method for providing a hardware diagnostic
-for x86 platforms. See the hw\_diag section for more about providing a
+for x86 platforms. See the [[Hardware Diagnostics [Optional]|Design-Spec-HW-Diagnostics#hardware-diagnostics-optional]] section for more about providing a
 hardware diagnostic.
 
 Installing the diag should be like installing a NOS. Use the NOS
@@ -201,7 +201,7 @@ independently from ONIE.
 
 All of the requirements specified in this section are illustrated by
 the `Demo Diag OS`, which comes with the ONIE source code. See the
-demo\_diag\_os section for more information.
+[[Demo Diagnostic OS Installer|Demo-Diag#demo-diagnostic-os-installer]] section for more information.
 
 ### Disk Partitioning
 

@@ -31,8 +31,8 @@ ONIE-compatible switching platform.
 
 For CPU architecture specific details see these sections:
 
--   powerpc\_hw\_requirements
--   x86\_hw\_requirements
+-   [[PowerPC Hardware Requirements|Design-Spec-PowerPC-HW-Requirements#powerpc-hardware-requirements]]
+-   [[x86 Hardware Requirements|Design-Spec-x86-HW-Requirements#x86-hardware-requirements]]
 
 ## Board EEPROM Information Format
 

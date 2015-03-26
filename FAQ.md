@@ -24,12 +24,12 @@ ONIE is a small operating system, pre-installed as firmware on bare
 metal network switches, that provides an environment for automated
 provisioning.
 
-To get started, read the onie\_overview section.
+To get started, read the [[Overview|Design-Spec-Overview#overview]] section.
 
 ## How often is ONIE released?
 
 ONIE is released every 3 months. For more details, read the
-release\_cycle section.
+[[source code Release Cycle|Release-Cycle#source-code-release-cycle]] section.
 
 ## I have a switch from vendor XYZ that does not have ONIE installed. Can I install ONIE on it myself?
 
@@ -57,7 +57,7 @@ platforms. This one of big accomplishments of the ONIE -- getting all
 the different hardware vendors to agree on a common EEPROM format.
 
 The EEPROM requirements are described in the
-non\_volatile\_board\_info section.
+[[Board EEPROM Information Format|Design-Spec-HW-Requirements#board-eeprom-information-format]] section.
 
 The EEPROM contents on non-ONIE product SKUs use the vendor's
 proprietary (and different per vendor) format. To ONIE-ize a box you
@@ -72,7 +72,7 @@ pool.
 Another thing to be aware of if you go down this path is that the
 non-ONIE and ONIE product SKUs may have front panel port labeling and
 FRU labeling differences. See the ONIE labeling requirements
-fru\_labeling section, which may differ from a vendor's non-ONIE SKU.
+[[Hardware Face Plate and FRU Numbering|Design-Spec-HW-Requirements#hardware-face-plate-and-fru-numbering]] section, which may differ from a vendor's non-ONIE SKU.
 
 ## Why is the default console baud rate 115200?
 
@@ -85,19 +85,19 @@ when no other address configuration mechanism works. This is usually
 *not* what you want and typically indicates your DHCP configuration is
 not quite right.
 
-See onie\_eth\_mgmt\_config for details.
+See [[Ethernet Management Console Port Configuration|Design-Spec-SW-Image-Discovery#ethernet-management-console-port-configuration]] for details.
 
 ## Is there a virtual machine implementation?
 
-Yes. See the x86\_virtual\_machine section for details.
+Yes. See the [[x86 Virtual Machine|Design-Spec-x86-Virtual-Machine#x86-virtual-machine]] section for details.
 
 ## Is there an ONIE state transition diagram?
 
 The ONIE states and transitions can be a little confusing. For a high
-level overview of the states and transitions, read the onie\_fsm
+level overview of the states and transitions, read the [[ONIE Finite State Machine|Design-Spec-Overview#onie-finite-state-machine]]
 section.
 
-For more details, read the full\_design\_spec chapter.
+For more details, read the [[Design Specification|Design-Spec#design-specification]] chapter.
 
 ## Can I set up a local cache of downloaded packages ONIE needs?
 
