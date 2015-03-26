@@ -375,7 +375,7 @@ switch, however, this method also requires a bit more configuration on
 the DHCP server.
 
 For more information on how ONIE uses VIVSO, see
-[[Vendor-Identifying Vendor-Specific Information (VIVSO)|(Design-Spec-SW-Image-Discovery#vendor-identifying-vendor-specific-information-vivso]]. Read
+[[Vendor-Identifying Vendor-Specific Information (VIVSO)|Design-Spec-SW-Image-Discovery#vendor-identifying-vendor-specific-information-vivso]]. Read
 that now if you are interested in using VIVSO. (I mean it, go now; we
 will wait for you to get back.)
 
