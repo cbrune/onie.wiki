@@ -62,7 +62,7 @@ used to dump this information and more. See the [[System Information|Design-Spec
 section for more about the `onie-sysinfo` command.
 
 The platform name must remain consistent across all ONIE modes as
-described in nos\_interface.
+described in [[Network Operating System Interface|Design-Spec-SW-NOS-Interface#network-operating-system-interface]].
 
 ## Installer Discovery Methods
 
@@ -259,7 +259,7 @@ Within this namespace, the following option codes are defined:
 | 4 | CPU Architecture | string | x86\_64 |
 | 5 | Machine Revision | string | 0 |
 
-See the u\_boot\_platform\_vars table for more information about the
+See the [[Platform Name and Identification|Design-Spec-SW-Image-Discovery#platform-name-and-identification]] table for more information about the
 platform name.
 
 #### Parameter Request List -- Option 55
@@ -469,7 +469,7 @@ style of BusyBox's `udhcpc`. A sample of those variables follows:
 | onie\_disco\_subnet | IP netmask |
 | onie\_disco\_vivso | VIVSO option data |
 
-See nos\_interface for more about the NOS installer.
+See [[Network Operating System Interface|Design-Spec-SW-NOS-Interface#network-operating-system-interface]] for more about the NOS installer.
 
 ## Footnotes
 

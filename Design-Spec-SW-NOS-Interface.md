@@ -159,7 +159,7 @@ A few useful commands included with ONIE are:
     as if it had been *discovered*.
 - `onie-self-update` -- It takes a URL to an ONIE updater image. This
     command downloads and runs the updater, just as if it had been
-    *discovered*. See the updating\_onie section for more about
+    *discovered*. See the [[Updating ONIE|Design-Spec-SW-Updating-ONIE]] section for more about
     updating ONIE.
 - `onie-discovery-stop` -- Stop the discovery process. This can be
     useful in debugging cases where the discovery process is
@@ -197,7 +197,7 @@ install a new version of ONIE.
 For more details on the `update` and `embed` operations see the
 CURT-FIXME sections for the corresponding CPU architectures:
 
-See the updating\_onie section for more about updating ONIE.
+See the [[Updating ONIE|Design-Spec-SW-Updating-ONIE]] section for more about updating ONIE.
 
 How to invoke the `update` and `embed` operations depends on the
 specific CPU architecture. See these sections for the corresponding

@@ -22,8 +22,9 @@
 ## x86 Interface Details
 
 This section describes the x86-specific methods used to implement the
-NOS interface. See the nos\_interface section for more about the NOS
-interface.
+NOS interface. See the
+[[Network Operating System Interface|Design-Spec-SW-NOS-Interface#network-operating-system-interface]]
+section for more about the NOS interface.
 
 ## x86 NOS Interface
 

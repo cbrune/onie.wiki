@@ -160,7 +160,7 @@ If you want to upgrade the ONIE version on the system, use the
 
     PLATFORM-OS:/ # update
 
-See updating\_onie for more details on this mode.
+See [[Updating ONIE|Design-Spec-SW-Updating-ONIE]] for more details on this mode.
 
 Demo Source Code Layout
 -----------------------

@@ -12,7 +12,7 @@ and installation phase, except that ONIE is looking for a different
 kind of image.
 
 When compiling ONIE, one of the build products is an ONIE updater. See
-the onie\_build\_products table.
+the [[Cross-Compiling ONIE|Building-ONIE#cross-compiling-onie]] section.
 
 To update ONIE, you follow a procedure similar to installing a network
 OS (NOS), except instead of using an NOS installer, you use the ONIE

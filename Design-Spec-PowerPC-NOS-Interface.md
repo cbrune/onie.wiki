@@ -19,7 +19,7 @@
 ## PowerPC Interface Details
 
 This section describes the PowerPC-specific methods used to implement
-the NOS interface. See the nos\_interface section for more about the
+the NOS interface. See the [[Network Operating System Interface|Design-Spec-SW-NOS-Interface#network-operating-system-interface]] section for more about the
 NOS interface.
 
 ## PowerPC Adding Kernel Command Arguments
@@ -39,7 +39,7 @@ example:
 
 On PowerPC, ONIE communicates with the NOS via U-Boot environment
 variables. Both ONIE and the NOS must be able to read and write U-Boot
-environment variables. See the nos\_interface section for more about
+environment variables. See the [[Network Operating System Interface|Design-Spec-SW-NOS-Interface#network-operating-system-interface]] section for more about
 the NOS interface.
 
 ### PowerPC NOS Installer

@@ -129,7 +129,7 @@ except in this case ONIE is trying to locate and run an ONIE updater
 instead of a NOS installer.
 
 For more on updating ONIE and the default ONIE updater file names, see
-[[updating ONIE|Design-Spec-SW-Updating-ONIE]].
+[[Updating ONIE|Design-Spec-SW-Updating-ONIE]].
 
 From the demo NOS prompt, verify the `update` command works
 correctly. See the demo NOS [[update command|Demo-OS#updating-onie]]
